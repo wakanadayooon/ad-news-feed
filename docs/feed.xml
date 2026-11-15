@@ -5,8 +5,164 @@
     <link>https://wakanadayooon.github.io/ad-news-feed</link>
     <description>広告プラットフォーム最新情報の自動収集フィード</description>
     <language>en</language>
-    <lastBuildDate>Tue, 10 Nov 2026 17:22:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 16:42:16 +0000</lastBuildDate>
     <atom:link href="https://wakanadayooon.github.io/ad-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Google Ads] The Google Ads Developer Blog is moving!</title>
+      <link>http://ads-developers.googleblog.com/2026/11/the-google-ads-developer-blog-is-moving.html</link>
+      <description>&lt;p&gt;
+Today we’re announcing the move of the Google Ads Developer Blog from Blogger to the &lt;a href="https://developers.google.com?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-blog-migration&amp;utm_content=learnmore-new-blog"&gt;Google for Developers&lt;/a&gt; platform, where it will be joining t</description>
+      <pubDate>2026-11-15T00:00:00Z</pubDate>
+      <guid isPermaLink="false">1d87be03ee22</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads API pilot: Secure API Access to your Manager Accounts</title>
+      <link>http://ads-developers.googleblog.com/2026/08/google-ads-api-pilot-secure-api-access.html</link>
+      <description>&lt;p&gt;
+The &lt;a target="_blank" href="https://developers.google.com/google-ads/api"&gt;Google Ads API&lt;/a&gt; is piloting a security feature designed for securing API access to Google Ads manager accounts. We are seeking developers who would like to participate in this pilot project and provide us with feedback</description>
+      <pubDate>2026-11-15T00:00:00Z</pubDate>
+      <guid isPermaLink="false">e85bde3f26f3</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Microsoft Ads] 2026 Microsoft Advertising Partner Awards: EMEA and LATAM winners announced</title>
+      <link>https://about.ads.microsoft.com/en/blog/post/november-2026/2026-microsoft-advertising-partner-awards-emea-and-latam-winners-announced</link>
+      <description>Congratulations to the winners of the 2026 Microsoft Advertising Partner Awards in EMEA and LATAM.</description>
+      <pubDate>2026-11-15T00:00:00Z</pubDate>
+      <guid isPermaLink="false">307e244d9c94</guid>
+      <category>Microsoft Advertising Blog</category>
+    </item>
+    <item>
+      <title>[Microsoft Ads] XBOX Video for Brands: A New Way to Get Closer to Play</title>
+      <link>https://about.ads.microsoft.com/en/blog/post/november-2026/xbox-video-for-brands-a-new-way-to-get-closer-to-play</link>
+      <description>Bring your brand closer to play with XBOX Video for Brands, a premium video advertising opportunity that supports player access to cloud gaming.</description>
+      <pubDate>2026-11-15T00:00:00Z</pubDate>
+      <guid isPermaLink="false">47d3af2fe37c</guid>
+      <category>Microsoft Advertising Blog</category>
+    </item>
+    <item>
+      <title>[General] PPC Advertising For Medical Practices 2027  - Best Strategies To Get More Leads</title>
+      <link>https://www.youtube.com/watch?v=7IZhOIFOph4</link>
+      <description>Paid advertising for medical practices, start to finish. This is a full compilation covering the channels worth your budget and then real campaign builds for four different practice types, so you can watch the part that matches your situation or work through all of it.
+
+It opens with the channels: G</description>
+      <pubDate>2026-11-15T00:00:00Z</pubDate>
+      <guid isPermaLink="false">a799904ad2d7</guid>
+      <category>Surfside PPC</category>
+    </item>
+    <item>
+      <title>[Google Ads] Healthcare Marketing Strategies 2027 - Get More Patients</title>
+      <link>https://www.youtube.com/watch?v=R-H5QgVVOUQ</link>
+      <description>Healthcare marketing strategies for 2027, every channel worth your budget and the order to build them in. It starts with the two that matter most, your website and Google Business Profile, then Google Ads, Local Services Ads, Meta Ads, Microsoft, LinkedIn, YouTube, and direct mail.
+
+Build a page for</description>
+      <pubDate>2026-11-14T00:00:00Z</pubDate>
+      <guid isPermaLink="false">9d51925a5419</guid>
+      <category>Surfside PPC</category>
+    </item>
+    <item>
+      <title>[Meta Ads] simple habits of s-tier creative strategists…</title>
+      <link>https://www.youtube.com/watch?v=MlyPcKQ7Mak</link>
+      <description>It’s more about doing the basics with excellence andddd far LESS about doing mind blowing creative work on demand
+
+more of a reminder to myself, really</description>
+      <pubDate>2026-11-13T00:00:00Z</pubDate>
+      <guid isPermaLink="false">dc95a1cb3c24</guid>
+      <category>Dara Denney</category>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Getting Conversions But No Real Sales- Surfside PPC Podcast Episode 34</title>
+      <link>https://www.youtube.com/watch?v=RLY5CtzCVIg</link>
+      <description>Google Ads is reporting conversions but nobody is buying. You tell the client you got 60 conversions last month and they say they never saw them. Episode 34 is how to troubleshoot that, because it is one of three things: a traffic problem, a tracking problem, or a sales problem, and the fix is diffe</description>
+      <pubDate>2026-11-13T00:00:00Z</pubDate>
+      <guid isPermaLink="false">03865217a2e9</guid>
+      <category>Surfside PPC</category>
+    </item>
+    <item>
+      <title>[Google Ads] We’re introducing a new transparency tool for invalid traffic in Google Ads.</title>
+      <link>https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_05_Laptop_Overview_Unbl.max-600x600.format-webp.webp"&gt;Google Ads introduces the Invalid Traffic Overview Card for campaign transparency. See your savings and credits from November 2026. Get the details.</description>
+      <pubDate>2026-11-12T00:00:00Z</pubDate>
+      <guid isPermaLink="false">7ca6dbaf3596</guid>
+      <category>Google Ads Blog (公式)</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Meta’s New Agreements Bring Clean Manufacturing to Data Center Supply Chains</title>
+      <link>https://about.fb.com/news/2026/11/meta-new-agreements-clean-manufacturing-data-center-supply-chains/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/11/How-Meta-is-Helping-Bring-Clean-Industry-to-Commercial-Scale_Thumbnail.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-cont</description>
+      <pubDate>2026-11-12T00:00:00Z</pubDate>
+      <guid isPermaLink="false">a3765d2692ad</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Google Ads] Your Brand Traffic Is Flattering Your Google Ads Results</title>
+      <link>https://ppchero.com/your-brand-traffic-is-flattering-your-google-ads-results/</link>
+      <description>&lt;p&gt;Your blended CPA may be flattering you. In two Google Ads audits, brand searches drove over half of conversions on just over a third of spend. Here's the fix.&lt;/p&gt;
+&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/your-brand-traffic-is-flattering-your-google-ads-results/"&gt;Your Brand</description>
+      <pubDate>2026-11-12T00:00:00Z</pubDate>
+      <guid isPermaLink="false">25fcf8ceb9c4</guid>
+      <category>PPC Hero (Brainlabs)</category>
+    </item>
+    <item>
+      <title>[Meta Ads] The 4 Levels of Creative Strategists Most Founders Don’t Know</title>
+      <link>https://www.youtube.com/watch?v=F9_3PXwKdjs</link>
+      <description>👉 Connect with Joanna Wallace: https://www.mentorpass.co/joannawallace?ref=984513
+Check out Joanna's YT: https://www.youtube.com/channel/UCcpYO252CsagHggGZ9kzwUw
+
+Hiring a great creative strategist can completely transform your brand’s performance. But how do you actually find the right person, eval</description>
+      <pubDate>2026-11-12T00:00:00Z</pubDate>
+      <guid isPermaLink="false">04ed00ff25fb</guid>
+      <category>Dara Denney</category>
+    </item>
+    <item>
+      <title>[Google Ads] 3 Times Google Ads Failed (And Why) [Inside Google Ads Ep 146]</title>
+      <link>https://www.youtube.com/watch?v=xY-KOSzxB_g</link>
+      <description>Google Ads doesn't work for every business. In this candid episode 146 of the Inside Google Ads podcast, Google Ads Coach Jyll Saskin Gales shares three real stories where she was not able to get Google Ads working for her clients. By walking through these "failures," Jyll breaks down what went wron</description>
+      <pubDate>2026-11-12T00:00:00Z</pubDate>
+      <guid isPermaLink="false">e4fa093d83c9</guid>
+      <category>Jyll Saskin Gales (The Google Pro)</category>
+    </item>
+    <item>
+      <title>[General] 【2026年10月】 広告媒体アップデートまとめ</title>
+      <link>https://anagrams.jp/blog/update-summary-2026-10/</link>
+      <description>&lt;p&gt;2026年10月は、各広告媒体で配信機能の拡充やAIを活用した新機能など、さまざまなアップデートが発表されました。 LINEヤフー広告は、ディスプレイ広告のオーディエンスリストの利用条件を緩和。検索連…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/update-summary-2026-10/"&gt;【2026年10月】 広告媒体アップデートまとめ&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム株式会社&lt;/a&gt;.&lt;/p&gt;</description>
+      <pubDate>2026-11-11T00:00:00Z</pubDate>
+      <guid isPermaLink="false">b949621250de</guid>
+      <category>アナグラム ブログ</category>
+    </item>
+    <item>
+      <title>[Google Ads] How to Evaluate Performance Max Beyond Conversion Volume</title>
+      <link>https://ppchero.com/how-to-evaluate-performance-max-beyond-conversion-volume/</link>
+      <description>&lt;p&gt;Evaluate Google Ads Performance Max beyond conversion volume with ROAS, margin, conversion quality and incrementality testing for cross-border ecommerce brands.&lt;/p&gt;
+&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/how-to-evaluate-performance-max-beyond-conversion-volume/"&gt;How to E</description>
+      <pubDate>2026-11-11T00:00:00Z</pubDate>
+      <guid isPermaLink="false">5509b198177f</guid>
+      <category>PPC Hero (Brainlabs)</category>
+    </item>
+    <item>
+      <title>[Google Ads] The REAL Secret to Winning with Meta Ads</title>
+      <link>https://www.youtube.com/watch?v=S7K_RybaTmw</link>
+      <description>Diversify your advertising with @GoogleAds today: https://bit.ly/4iFXWKV #ad #GooglePartner
+
+👉 Check out my new Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
+
+👉 Let my agency run your Meta ads for you: https://www.heathmedia.co.uk/agency
+
+No one talk</description>
+      <pubDate>2026-11-11T00:00:00Z</pubDate>
+      <guid isPermaLink="false">c5e49bdb9375</guid>
+      <category>Ben Heath</category>
+    </item>
+    <item>
+      <title>[Meta Ads] How I'm Using AI to Create Meta Ads</title>
+      <link>https://www.youtube.com/watch?v=CQWIKlvzaRg</link>
+      <description>Ad creation is the part of Meta advertising Jon dreads most, and AI is the obvious fix. But he won't produce the generic slop he can spot from a single headline. So Jon built a system around his own voice and standards, and it's beating the ads he used to make himself.</description>
+      <pubDate>2026-11-11T00:00:00Z</pubDate>
+      <guid isPermaLink="false">fa5a794f3779</guid>
+      <category>Jon Loomer</category>
+    </item>
     <item>
       <title>[Google Ads] Display targeting changes in Demand Gen campaigns starting the week of December 1, 2026</title>
       <link>http://ads-developers.googleblog.com/2026/11/display-targeting-changes-in-demand-gen.html</link>
@@ -90,6 +246,14 @@ Earlier this year, the&lt;a href="https://developers.google.com/google-ads/api?u
       <pubDate>2026-11-10T00:00:00Z</pubDate>
       <guid isPermaLink="false">1933543f9ac5</guid>
       <category>Loves Data</category>
+    </item>
+    <item>
+      <title>[General] 広告アカウントはどこから見る？分析から改善提案までの考え方を実例で紹介</title>
+      <link>https://www.kwm.co.jp/blog/ads-account-analysis/</link>
+      <description>運用している広告アカウントの成果が悪く、管理画面を開いて分析をする。営業段階のお客さまの広告アカウントに課題がないかを見るために分析をする。広告アカウントの分析は、代理店、自社運用を問わず、Web 広告に携わる人なら誰で [&amp;#8230;]</description>
+      <pubDate>2026-11-10T00:00:00Z</pubDate>
+      <guid isPermaLink="false">e927a7fe863c</guid>
+      <category>キーマケのブログ</category>
     </item>
     <item>
       <title>[Google Ads] Holiday 100: Your guide to this year’s top trending gifts</title>
@@ -782,193 +946,6 @@ On &lt;strong&gt;August 31, 2026, &lt;/strong&gt;we are aligning &lt;a target="_
       <pubDate>2026-10-21T00:00:00Z</pubDate>
       <guid isPermaLink="false">a70ff918af47</guid>
       <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Microsoft Ads] Work smarter this holiday season: What’s new in Microsoft Monetize</title>
-      <link>https://about.ads.microsoft.com/en/blog/post/october-2026/work-smarter-this-holiday-season-what-new-in-microsoft-monetize</link>
-      <description>Our latest updates are designed to help you move faster, monetize smarter, and get more from Microsoft Monetize ahead of the holiday demand peak.</description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">21d0f91d313f</guid>
-      <category>Microsoft Advertising Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] Meta Ads vs Google Ads for E-Commerce (How to Scale Both)</title>
-      <link>https://www.youtube.com/watch?v=zSBWC_v27Ks</link>
-      <description>Are you ready to Scale your Business or Brand with Google Ads?
-
-👉 Apply for DDA: On Demand now and let's Grow your business with Google Ads together: https://www.definedigitalacademy.com/on-demand
-
-Get More help from Aaron with your Google Ads Campaigns:
-
-👉 Get Free Access to my "Keywords &amp; SWOT Ana</description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">105cfc32e482</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] When Does Frequency Lead to Creative Fatigue?</title>
-      <link>https://www.youtube.com/watch?v=H1zzQQy1juE</link>
-      <description>When performance drops, advertisers reach for the same culprit, too much frequency and creative fatigue. But there's no magic frequency number to fear, and a quick drop in results usually points to a deeper problem than how often an ad is shown. Jon explains what's really happening when ads die afte</description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">eab8ca9492ef</guid>
-      <category>Jon Loomer</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Sunsetting Marketing Messages on the Cloud API: Upgrade to the Marketing Messages API for WhatsApp before October 2027</title>
-      <link>https://developers.facebook.com/blog/post/2026/10/21/sunsetting-marketing-messages-on-the-cloud-api/</link>
-      <description>Marketing messages on WhatsApp sent through the Cloud API will sunset on October 13, 2027. To continue sending marketing messages, businesses need to upgrade to the Marketing Messages API for WhatsApp.</description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">3c14da31cb8f</guid>
-      <category>Meta Developers Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] High-Intent Keywords Explained: What Actually Signals Someone Is Ready to Buy</title>
-      <link>https://www.youtube.com/watch?v=suy5Yf1WwX4</link>
-      <description>In this video, learn what buyer intent keywords are and how to spot the searches that signal someone is ready to buy, not just browsing. Discover how words like “best,” “review,” “pricing,” and “versus” fit on the intent spectrum, and how Googling a keyword and reading the results page can reveal wh</description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">81d378ccd7d3</guid>
-      <category>Solutions 8</category>
-    </item>
-    <item>
-      <title>[Google Ads] Audience Targeting &amp; Google Ads</title>
-      <link>https://www.youtube.com/watch?v=Wh2HLaQaQJk</link>
-      <description>Obsessing over audience targeting in every Google Ads campaign? It’s not the main driver for all of them.
-
-Every campaign type has a core driver that really moves the needle.
-
-For Search and Shopping, it’s your keywords and your shopping feed. Audiences and conversion data are relevant, but they’re </description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">1196dd6e9df0</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
-    </item>
-    <item>
-      <title>[Google Ads] Your Symptom Is Not The Real Problem | Sarah Stemen | PPC Zone October 2026</title>
-      <link>https://www.youtube.com/watch?v=w6UkpsFmWoQ</link>
-      <description>Sarah Stemen is a Paid Ads Consultant, President of the Paid Search Association, and a recognized top influencer in paid search. With 17+ years in PPC, she specializes in helping businesses fix lost ad spend, navigate Google Ads automation, and scale profitable in-house campaigns.
-
-You can find her </description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">4542318b327c</guid>
-      <category>Jyll Saskin Gales (The Google Pro)</category>
-    </item>
-    <item>
-      <title>[General] AI Max in 2026-2027: What’s Working &amp; What Bleeds Budget</title>
-      <link>https://ppchero.com/ai-max-in-2026-2027-whats-working-what-bleeds-budget/</link>
-      <description>&lt;p&gt;Learn what’s working with AI Max in 2026-2027 &amp;#038; how paid search marketers can optimize, train, and scale AI-driven campaigns with the 6-step AI Max framework.&lt;/p&gt;
-&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/ai-max-in-2026-2027-whats-working-what-bleeds-budget/"&gt;AI Max in</description>
-      <pubDate>2026-10-20T00:00:00Z</pubDate>
-      <guid isPermaLink="false">720a296593e7</guid>
-      <category>PPC Hero (Brainlabs)</category>
-    </item>
-    <item>
-      <title>[General] Choose an Audience for Each Ad Creative</title>
-      <link>https://www.jonloomer.com/choose-an-audience-for-each-ad-creative/</link>
-      <description>&lt;div&gt;&lt;img width="300" height="157" src="https://www.jonloomer.com/wp-content/uploads/2026/10/Choose-an-Audience-for-Each-Ad-Creative-300x157.png" class="attachment-medium size-medium wp-post-image" alt="Choose an Audience for Each Ad Creative" style="margin-bottom: 15px;" decoding="async" srcset="ht</description>
-      <pubDate>2026-10-20T00:00:00Z</pubDate>
-      <guid isPermaLink="false">0e803ae443a5</guid>
-      <category>Jon Loomer Digital</category>
-    </item>
-    <item>
-      <title>[Meta Ads] What's happening to Facebook Ads right now?</title>
-      <link>https://www.youtube.com/watch?v=3ReT1bzLFhU</link>
-      <description>Get the Meta Ad Creative Prompt Pack for FREE (via HubSpot): https://clickhubspot.com/da32b7
-
-👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-I have seen a lot of negativity towards Facebook ads recently. Comments saying that Facebo</description>
-      <pubDate>2026-10-20T00:00:00Z</pubDate>
-      <guid isPermaLink="false">459174ee210b</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[Meta Ads] The hack to getting better results from the same ads</title>
-      <link>https://www.youtube.com/watch?v=4UQomA2f0-0</link>
-      <description>Localization is one of my favorite use cases for AI. 
-
-We have a handful of clients where we are using @Elevenlabs to make ad creatives in different languages: Spanish, German, Italian, and French. 
-
-Heck, we were even experimenting with different accents this week, like British and Aussie English. </description>
-      <pubDate>2026-10-20T00:00:00Z</pubDate>
-      <guid isPermaLink="false">67d68aedd344</guid>
-      <category>Dara Denney</category>
-    </item>
-    <item>
-      <title>[Google Ads] How to Analyze Data with AI in Google Sheets (Step-by-Step)</title>
-      <link>https://www.youtube.com/watch?v=6ygWRPnLT-U</link>
-      <description>Learn how to use Gemini in Google Sheets to organize and analyze website feedback. In this step-by-step tutorial, you'll use AI to categorize responses, analyze sentiment, identify feedback that needs attention, and summarize the main themes in your data.
-
-This is the second video in our two-part se</description>
-      <pubDate>2026-10-20T00:00:00Z</pubDate>
-      <guid isPermaLink="false">bc8027a6f5a0</guid>
-      <category>Loves Data</category>
-    </item>
-    <item>
-      <title>[Google Ads] Expanding our defenses against financial scam ads</title>
-      <link>https://blog.google/products/ads-commerce/financial-services-verification-united-states-canada/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/financial_protection_US__Canada.max-600x600.format-webp.webp"&gt;We’re introducing new safeguards in early 2027 to help protect people in the U.S. and Canada from financial scams.</description>
-      <pubDate>2026-10-20T00:00:00Z</pubDate>
-      <guid isPermaLink="false">14acb0c60476</guid>
-      <category>Google Ads Blog (公式)</category>
-    </item>
-    <item>
-      <title>[Google Ads] AI Is Making Google Ads Agencies Dumber</title>
-      <link>https://www.youtube.com/watch?v=D7nI46UtEqc</link>
-      <description>Taking Claude’s Google Ads recommendations at face value? I think AI is making a lot of people dumber.
-
-We use Claude as a diagnostic tool every day of the week. But getting it to recommend what optimisations to make inside Google Ads? 
-
-We don’t do it and I don’t recommend it.
-
-When we review accou</description>
-      <pubDate>2026-10-20T00:00:00Z</pubDate>
-      <guid isPermaLink="false">4a1dd838b857</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
-    </item>
-    <item>
-      <title>[General] Restriction Period for Political Ads in the US</title>
-      <link>https://www.jonloomer.com/qvt/restriction-period-political-ads/</link>
-      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/10/restriction-period-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="Restriction Period for Political Ads in the US" style="margin-bottom: 15px;" decoding="async" fetchpriority="high" s</description>
-      <pubDate>2026-10-19T00:00:00Z</pubDate>
-      <guid isPermaLink="false">71a55623e35d</guid>
-      <category>Jon Loomer Digital</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Meta Ads Placement Selection Gone! Here's the fix...</title>
-      <link>https://www.youtube.com/watch?v=8w4Vxu1v6x8</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-Meta has decided to remove our ability to select which placements we want our ads to appear in on Facebook and Instagram. Fortunately there is a workaround, that I demonstrate in this </description>
-      <pubDate>2026-10-19T00:00:00Z</pubDate>
-      <guid isPermaLink="false">9c033351c4bc</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[General] Should you worry about Keyword Quality Score</title>
-      <link>https://www.youtube.com/watch?v=-R1BnE7n2dU</link>
-      <description>Chasing a 10/10 Keyword Quality Score? You might be focused on the wrong number.
-
-Google scores your keyword 1 to 10 on how relevant your ad copy and landing page are to it.
-
-Sitting at a 1 or 2? That’s a red warning. Google ranks you low and there’s a high chance your ads won’t show.
-
-At a 3, 4 or </description>
-      <pubDate>2026-10-19T00:00:00Z</pubDate>
-      <guid isPermaLink="false">c26d6d25f21a</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
-    </item>
-    <item>
-      <title>[Google Ads] Why Turning Off "Bad" Google Ads Campaigns Kills Your Revenue</title>
-      <link>https://www.youtube.com/watch?v=Ace9aGe21EU</link>
-      <description>Are you ready to Scale your Business or Brand with Google Ads?
-
-👉 Apply for DDA: On Demand now and let's Grow your business with Google Ads together: https://www.definedigitalacademy.com/on-demand
-
-Get More help from Aaron with your Google Ads Campaigns:
-
-👉 Get Free Access to my "Keywords &amp; SWOT Ana</description>
-      <pubDate>2026-10-19T00:00:00Z</pubDate>
-      <guid isPermaLink="false">2f40d078b41f</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
     </item>
   </channel>
 </rss>
