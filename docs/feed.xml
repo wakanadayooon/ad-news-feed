@@ -5,8 +5,650 @@
     <link>https://wakanadayooon.github.io/ad-news-feed</link>
     <description>広告プラットフォーム最新情報の自動収集フィード</description>
     <language>en</language>
-    <lastBuildDate>Sun, 15 Nov 2026 16:42:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:38:57 +0000</lastBuildDate>
     <atom:link href="https://wakanadayooon.github.io/ad-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Google Ads] See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
+      <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"&gt;Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">6a5c816aecae</guid>
+      <category>Google Ads Blog (公式)</category>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads language targeting changes starting September 2026</title>
+      <link>http://ads-developers.googleblog.com/2026/08/google-ads-language-targeting-changes.html</link>
+      <description>&lt;p&gt;
+We're making changes to language targeting for Search, AI Max for Search, and Performance Max campaigns in Google Ads, simplifying campaign management while maintaining a high-quality ad experience.
+&lt;/p&gt;
+&lt;p&gt;
+Effective&lt;strong&gt; late September 2026: &lt;/strong&gt;
+&lt;/p&gt;&lt;ul&gt;
+
+&lt;li&gt;For &lt;strong&gt;Search and AI</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">34e8924a3a2d</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Google Ads] Migrate Campaign-level Broad Match and Automatically Created Assets to AI Max</title>
+      <link>http://ads-developers.googleblog.com/2026/08/migrate-campaign-level-broad-match-and.html</link>
+      <description>&lt;p&gt;
+The legacy automigrations are divided into two separate phases: 
+&lt;/p&gt;&lt;ul&gt;
+
+&lt;li&gt;&lt;strong&gt;Phase 1&lt;/strong&gt; (&lt;a target="_blank" href="https://support.google.com/google-ads/answer/13389795?hl=en"&gt;Campaign-level Broad Match&lt;/a&gt; and &lt;a target="_blank" href="https://support.google.com/google-ads/answer/</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">9761b7123669</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Google Ads] Query report data with the Campaign Manager 360 API</title>
+      <link>http://ads-developers.googleblog.com/2026/08/query-report-data-with-campaign-manager.html</link>
+      <description>&lt;p&gt;
+  You can now use the &lt;code&gt;reportData.query&lt;/code&gt; endpoint in the Campaign
+  Manager 360 API to synchronously query your campaign performance data and
+  retrieve structured JSON data directly in the response.
+&lt;/p&gt;
+&lt;p&gt;
+  The new &lt;code&gt;reportData.query&lt;/code&gt; endpoint offers a simplified option </description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">b91882c93ae3</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only</title>
+      <link>https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/CFO-INdia-cover-photo-2.png?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/12/CFO-INdia-cover-photo-2.png</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">6cf5fdc5097c</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Meta Ads] WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India</title>
+      <link>https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-6.03.59-PM.png?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">23621a8360a1</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents</title>
+      <link>https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Thumbnail-1.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.c</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">b8711b1a8be0</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Introducing Scam Alert on WhatsApp</title>
+      <link>https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert_Thumbnail.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert_Thumbnail.jpg</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">1f37b8001957</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Microsoft Ads] Put AI to work engaging customers in more places: What's new in Microsoft Advertising this November</title>
+      <link>https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november</link>
+      <description>The latest Microsoft Advertising updates that help advertisers grow results across campaigns.</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">16ccd790983b</guid>
+      <category>Microsoft Advertising Blog</category>
+    </item>
+    <item>
+      <title>[Microsoft Ads] Building the next generation of automated bidding at Microsoft Advertising</title>
+      <link>https://about.ads.microsoft.com/en/blog/post/november-2026/building-the-next-generation-of-automated-bidding-at-microsoft-advertising</link>
+      <description>Learn about improvements rolling out to Microsoft Advertising’s automated bidding, performance so far, and best practices to take full advantage.</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">a06f1892fba0</guid>
+      <category>Microsoft Advertising Blog</category>
+    </item>
+    <item>
+      <title>[General] Check Your Breakdowns: Meta May Be Using AI Text You Turned Off</title>
+      <link>https://www.jonloomer.com/meta-ai-generated-text-turned-off/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="157" src="https://www.jonloomer.com/wp-content/uploads/2026/12/Check-Your-Meta-Text-Breakdowns-300x157.png" class="attachment-medium size-medium wp-post-image" alt="Check Your Breakdowns: Meta May Be Using AI Text You Turned Off" style="margin-bottom: 15px;" decoding="a</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">a67266c7b6a0</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[Meta Ads] The BEST Facebook Ad Campaign Structure For 2027 (New Data)</title>
+      <link>https://www.youtube.com/watch?v=_9viSgy23N8</link>
+      <description>👉 Check out my new Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
+
+👉 Let my agency run your Meta ads for you: https://www.heathmedia.co.uk/agency
+
+10% off Hyros for the first 20 people - get better Meta ad results with improved data accuracy: http://h</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">8a3b23ceb957</guid>
+      <category>Ben Heath</category>
+    </item>
+    <item>
+      <title>[Google Ads] $35 a Click for Roofing Ads. Is It Worth It? #Shorts</title>
+      <link>https://www.youtube.com/watch?v=BE-4ol_Fz3A</link>
+      <description>Full breakdown: real cost per click numbers by industry 👉 https://youtu.be/C7yW8w7orv4
+#googleads #roofingmarketing #ppc</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">92d9094a8861</guid>
+      <category>Surfside PPC</category>
+    </item>
+    <item>
+      <title>[General] What Is SEM or Search Engine Marketing? - Quick Marketing Lessons by Surfside PPC</title>
+      <link>https://www.youtube.com/watch?v=OGFVBa0zlW4</link>
+      <description>What is SEM, or search engine marketing, in 2027? In this quick marketing lesson I explain what search engine marketing is, how SEM is different from SEO, and the four pieces every SEM campaign needs to bring in leads from Google and Bing.
+
+SEM is paying to show up when people search on Google or Bi</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">10c04af21f05</guid>
+      <category>Surfside PPC</category>
+    </item>
+    <item>
+      <title>[Google Ads] What Happens When You Delete a Data Stream in Google Analytics 4?</title>
+      <link>https://www.youtube.com/watch?v=lXLXHNr69r0</link>
+      <description>Find out what happens to your historical data when you delete a web data stream in Google Analytics 4 (GA4). In this walkthrough, I’ll delete a stream in a test property and check whether the data it already collected still appears in the reports.
+
+First, we’ll look at the report before deleting the</description>
+      <pubDate>2026-12-08T00:00:00Z</pubDate>
+      <guid isPermaLink="false">9d45da4ceb67</guid>
+      <category>Loves Data</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Learn How to Make Your Posts Go Further on Threads</title>
+      <link>https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/Threads-Ranking_Thumbnail.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/12/Threads-Ranking_Thumbnail</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">a2742fcedaf2</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Meet Muse: Your Personal AI Agent, Now in the EU</title>
+      <link>https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/</link>
+      <description>&lt;div&gt;&lt;img width="819" height="1024" src="https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?fit=819%2C1024" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" decoding="async" srcset="https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">baf2b0edb52e</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Meta Ads] One-year update on Meta’s compliance with Australia’s social media ban</title>
+      <link>https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2024/01/DM-Teen-Default_Parent-Controls-Bundle_Thumbnail.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2024/01/DM</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">ccaf361026d4</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[General] Paid Media Trends and Predictions for 2027 and Beyond</title>
+      <link>https://ppchero.com/paid-media-trends-and-predictions-for-2027/</link>
+      <description>&lt;p&gt;Some of our 2026 Hero Conf speakers and PPC Hero authors, share their expert insights on what’s shaping the future of PPC and digital advertising in 2027 and beyond.&lt;/p&gt;
+&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/paid-media-trends-and-predictions-for-2027/"&gt;Paid Media Trends</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">648769edb632</guid>
+      <category>PPC Hero (Brainlabs)</category>
+    </item>
+    <item>
+      <title>[General] Customer Lifecycle Strategy Updates</title>
+      <link>https://www.jonloomer.com/qvt/customer-lifecycle-strategy-updates/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/12/customer-lifecycle-strategy-updates-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="Customer Lifecycle Strategy Updates" style="margin-bottom: 15px;" decoding="async" loading="lazy" s</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">5498d9336f55</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[General] 28-Day Conversion Window for Value Optimization of App Ads</title>
+      <link>https://www.jonloomer.com/qvt/28-day-conversion-window-value-optimization-app-ads/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/12/28-day-value-optimization-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="28-Day Conversion Window for Value Optimization of App Ads" style="margin-bottom: 15px;" decoding="async" loa</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">c54a92058931</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[Meta Ads] #ad This is how I used @claude to launch my brand in just 1 day:</title>
+      <link>https://www.youtube.com/watch?v=HYAD5aovpeU</link>
+      <description>First, I asked for a task list of everything I needed to complete so I could launch ads that very same day.
+
+Next, I got to work on a design kit. This was really fun and I felt like I could see the brand actually coming to life.
+
+Third: I had it build a wireframe and write copy for my landing page.
+</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">613932a7afba</guid>
+      <category>Dara Denney</category>
+    </item>
+    <item>
+      <title>[Meta Ads] I'm building a $1M Brand with Claude</title>
+      <link>https://www.youtube.com/watch?v=QnpY9bVlkkA</link>
+      <description>Try Claude: http://clau.de/DaraDenney
+
+A few weeks ago I woke up and decided today is the day I launch my e-commerce brand. By the end of the night, I had a landing page, 55 ads, and a full launch live on Meta -- all built using Claude.
+
+In this video, I walk you through the exact step-by-step bluep</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">6535b7c7f6ac</guid>
+      <category>Dara Denney</category>
+    </item>
+    <item>
+      <title>[Google Ads] More Google Ads Conversions, Zero Profit? Here’s What’s Actually Broken</title>
+      <link>https://www.youtube.com/watch?v=VaN4xGWUs7U</link>
+      <description>👉 Request access to our NEW DDA Google Ads Tools here:  https://www.definedigitalacademy.com/dda-tools
+
+Access Jackson’s Wealth health check here: https://www.wealthhealthcheck.com.au/2026-plusbonuses-v3
+
+Find more about Aureus here: https://www.aureusfinancial.com.au
+
+
+
+Get More help from Aaron wit</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">c4192689be6d</guid>
+      <category>Aaron Young (Define Digital Academy)</category>
+    </item>
+    <item>
+      <title>[General] Spotify Wrapped Billboards and Other Out-of-Home Ads #Shorts</title>
+      <link>https://www.youtube.com/watch?v=UIKH-qtRzRw</link>
+      <description>Full breakdown: all 13 types of advertising, with examples and channels 👉 https://youtu.be/qfUXotN9hQg
+#billboards #advertising #localmarketing</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">699fd2116456</guid>
+      <category>Surfside PPC</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Customer Lifecycle Strategy Updates</title>
+      <link>https://www.youtube.com/watch?v=VRMz-jYdGNk</link>
+      <description>Meta made a series of updates to Customer Lifecycle Strategy related to automatic customer exclusions and audience labels. Here's what you need to know...</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">3430c9b6d1fe</guid>
+      <category>Jon Loomer</category>
+    </item>
+    <item>
+      <title>[Meta Ads] 28-Day Conversion Window for Value Optimization of App Ads</title>
+      <link>https://www.youtube.com/watch?v=l_2AtGHWC7g</link>
+      <description>Meta announced that app advertisers will be able to optimize for purchase value with a 28-day conversion window. Details here...</description>
+      <pubDate>2026-12-07T00:00:00Z</pubDate>
+      <guid isPermaLink="false">7730f3f0d2b9</guid>
+      <category>Jon Loomer</category>
+    </item>
+    <item>
+      <title>[General] AI時代の逆を行く「完全一致×手動入札」で、一般検索キャンペーンのCPA約77%減・獲得数約1.8倍になった事例</title>
+      <link>https://anagrams.jp/blog/exact-match-manual-bidding/</link>
+      <description>&lt;p&gt;Googleによると、毎日の検索の約15%は、これまで一度も検索されたことのない語句です。 参考：Google トレンドを活用するための 15 のヒント（Google Japan Blog） 検索広告…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/exact-match-manual-bidding/"&gt;AI時代の逆を行く「完全一致×手動入札」で、一般検索キャンペーンのCPA約77%減・獲得数約1.8倍になった事例&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム株式</description>
+      <pubDate>2026-12-06T00:00:00Z</pubDate>
+      <guid isPermaLink="false">164ddff6af8f</guid>
+      <category>アナグラム ブログ</category>
+    </item>
+    <item>
+      <title>[General] 自社製品の検索数を意図的に増やす　検索創出型マーケティングの仕組みや向いているケース、必要な準備を解説</title>
+      <link>https://www.kwm.co.jp/blog/scm/</link>
+      <description>Web 広告に取り組む企業が増え、運用の最適化が進む中で「成果を維持することはできても、ここからの大幅な拡大が難しい」というお悩みに直面している方も多いのではないでしょうか。 特に主要キーワードの獲得を一通りやり切り、手 [&amp;#8230;]</description>
+      <pubDate>2026-12-06T00:00:00Z</pubDate>
+      <guid isPermaLink="false">d2b4058bf2ed</guid>
+      <category>キーマケのブログ</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration</title>
+      <link>https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Thumbnail.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" src</description>
+      <pubDate>2026-12-04T00:00:00Z</pubDate>
+      <guid isPermaLink="false">b1b21c4556bb</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe</title>
+      <link>https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/</link>
+      <description>&lt;div&gt;&lt;img width="960" height="540" src="https://about.fb.com/wp-content/uploads/2022/02/Phone-user.jpg?fit=960%2C540" class="attachment-large size-large wp-post-image" alt="Two people walking looking at a mobile phone" style="margin-bottom: 15px;" decoding="async" srcset="https://about.fb.com/wp-con</description>
+      <pubDate>2026-12-04T00:00:00Z</pubDate>
+      <guid isPermaLink="false">2247c368cd1d</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[General] 【2026年11月】広告媒体アップデートまとめ</title>
+      <link>https://anagrams.jp/blog/update-summary-2026-11/</link>
+      <description>&lt;p&gt;11月は、新しい広告フォーマットの発表や、配信の最適化や成果に関わる仕様変更が複数の媒体で相次いだ月でした。 特に注目なのは、LINEヤフー広告の「チャット誘導広告」です。広告をクリックしたユーザーを…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/update-summary-2026-11/"&gt;【2026年11月】広告媒体アップデートまとめ&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム株式会社&lt;/a&gt;.&lt;/p&gt;</description>
+      <pubDate>2026-12-04T00:00:00Z</pubDate>
+      <guid isPermaLink="false">3a8b672922cb</guid>
+      <category>アナグラム ブログ</category>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads Is Sourcing Your Video Content</title>
+      <link>https://ppchero.com/google-ads-is-sourcing-your-video-content/</link>
+      <description>&lt;p&gt;Learn how Google Ads really selects and uses videos in Performance Max campaigns, and what you should do about it. &lt;/p&gt;
+&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/google-ads-is-sourcing-your-video-content/"&gt;Google Ads Is Sourcing Your Video Content&lt;/a&gt; first appeared on &lt;a r</description>
+      <pubDate>2026-12-04T00:00:00Z</pubDate>
+      <guid isPermaLink="false">43903c0dee31</guid>
+      <category>PPC Hero (Brainlabs)</category>
+    </item>
+    <item>
+      <title>[Google Ads] Stay ahead of culture with YouTube Insights.</title>
+      <link>https://blog.google/products/ads-commerce/youtube-insights-launch/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp"&gt;Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.</description>
+      <pubDate>2026-12-03T00:00:00Z</pubDate>
+      <guid isPermaLink="false">435316b909e8</guid>
+      <category>Google Ads Blog (公式)</category>
+    </item>
+    <item>
+      <title>[Meta Ads] New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls</title>
+      <link>https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/New-updates-to-Messenger-Kids_Thumbnail.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/12/New-updates</description>
+      <pubDate>2026-12-03T00:00:00Z</pubDate>
+      <guid isPermaLink="false">6e72af182377</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[General] 【2027年2月から】動的検索広告は AI Max へ。自動アップグレード前に試して見えた、成果の変化と移行時の注意点</title>
+      <link>https://www.kwm.co.jp/blog/ai-max-update/</link>
+      <description>2026年9月から、自動作成アセットやキャンペーン単位のインテント マッチを利用している検索キャンペーンの AI Max への自動アップグレードが始まりました。2027年2月からは、動的検索広告（DSA）を利用しているキ [&amp;#8230;]</description>
+      <pubDate>2026-12-03T00:00:00Z</pubDate>
+      <guid isPermaLink="false">583ee5f0896c</guid>
+      <category>キーマケのブログ</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Do your Meta ad results fluctuate a lot?</title>
+      <link>https://www.youtube.com/watch?v=GX75-ezXnbE</link>
+      <description>👉 Check out my new Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
+
+👉 Let my agency run your Meta ads for you: https://www.heathmedia.co.uk/agency
+
+If your Meta ad results are very inconsistent and fluctuate a lot, this video is for you...
+
+If you’re n</description>
+      <pubDate>2026-12-03T00:00:00Z</pubDate>
+      <guid isPermaLink="false">03d65780b6cd</guid>
+      <category>Ben Heath</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Use this 70:20:10 rule for creative strategy</title>
+      <link>https://www.youtube.com/watch?v=tX4grmpMP2s</link>
+      <description>One of the biggest mistakes I see marketers make when writing scripts for creators?
+
+Spending WAY too much time on the wrong parts of the script.
+
+When I’m developing ad scripts, I like to follow what I call the 70:20:10 rule.
+
+And yes, a disproportionate amount of that goes into the hook.
+
+But one </description>
+      <pubDate>2026-12-03T00:00:00Z</pubDate>
+      <guid isPermaLink="false">5099326319cb</guid>
+      <category>Dara Denney</category>
+    </item>
+    <item>
+      <title>[Google Ads] Do THIS Before You Scale Performance Max [Inside Google Ads Ep149]</title>
+      <link>https://www.youtube.com/watch?v=gjfiV3UAi94</link>
+      <description>Have you ever increased your budget on a Performance Max campaign, only to watch the algorithm spend the extra money - but not deliver extra conversions? In episode 149 of the Inside Google Ads podcast, Google Ads Coach Jyll Saskin Gales shares a real case study from her client, Santos, an in-house </description>
+      <pubDate>2026-12-03T00:00:00Z</pubDate>
+      <guid isPermaLink="false">8ec3c4598a83</guid>
+      <category>Jyll Saskin Gales (The Google Pro)</category>
+    </item>
+    <item>
+      <title>[Google Ads] 6 tips to stay safe online and spot modern advertising scams</title>
+      <link>https://blog.google/products/ads-commerce/how-to-spot-scam-ads/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp"&gt;Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.</description>
+      <pubDate>2026-12-02T00:00:00Z</pubDate>
+      <guid isPermaLink="false">6ce882dff88d</guid>
+      <category>Google Ads Blog (公式)</category>
+    </item>
+    <item>
+      <title>[General] B2B Paid Media: Stop, Start, Continue in 2027 | Pauline Jakober | PPC Zone December 2026</title>
+      <link>https://www.youtube.com/watch?v=wROwDO5zcSg</link>
+      <description>Pauline Jakober is a veteran paid media strategist who specializes in breaking through performance plateaus for clients in specialized industries such as life science, medical device, robotics and professional development. As the Founder of Group Twenty Seven—a Google Premier Partner agency—and an e</description>
+      <pubDate>2026-12-02T00:00:00Z</pubDate>
+      <guid isPermaLink="false">1892c0316f4b</guid>
+      <category>Jyll Saskin Gales (The Google Pro)</category>
+    </item>
+    <item>
+      <title>[Meta Ads] The 15 Troubleshooting Steps for Sales Campaigns</title>
+      <link>https://www.youtube.com/watch?v=zrbBgO7KUEI</link>
+      <description>Your sales ads aren't working, so the instinct is to add more. More ad sets, more testing, more control. But that's usually what's making things worse. Jon runs through 15 fast questions to diagnose a struggling sales campaign, and why the fix almost always starts with doing less, then fixing the ad</description>
+      <pubDate>2026-12-02T00:00:00Z</pubDate>
+      <guid isPermaLink="false">18c4e80d686e</guid>
+      <category>Jon Loomer</category>
+    </item>
+    <item>
+      <title>[Google Ads] 商圏外の見込み客にも届く！AI Maxの「関心対象地域」とは？活用できる業種と設定手順を解説</title>
+      <link>https://www.kwm.co.jp/blog/ai-max-area-of-interest/</link>
+      <description>「地域ごとに広告文を変えたいけれど、キャンペーンが細分化されすぎて管理が限界・・・」「AI Max の新しい地域設定が気になっているが、公式ヘルプが難しくてよくわからない」 自社で Google 広告を運用しているマーケ [&amp;#8230;]</description>
+      <pubDate>2026-12-01T00:00:00Z</pubDate>
+      <guid isPermaLink="false">407e7bb65051</guid>
+      <category>キーマケのブログ</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Don’t Assume Intent From a Meta Ads Action</title>
+      <link>https://www.jonloomer.com/assume-intent-meta-ads/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="157" src="https://www.jonloomer.com/wp-content/uploads/2026/11/dont-assume-intent-uniform-title-300x157.png" class="attachment-medium size-medium wp-post-image" alt="Don&amp;#039;t Assume Intent From a Meta Ads Action" style="margin-bottom: 15px;" decoding="async" loading="</description>
+      <pubDate>2026-12-01T00:00:00Z</pubDate>
+      <guid isPermaLink="false">aed1daeaed1b</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[Google Ads] Facebook Ads Targeting Just Changed Forever!</title>
+      <link>https://www.youtube.com/watch?v=ajaR78bFvSs</link>
+      <description>Diversify your advertising with @GoogleAds today: https://bit.ly/4iFXWKV #GooglePartner
+
+👉 Check out my new Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
+
+👉 Let my agency run your Meta ads for you: https://www.heathmedia.co.uk/agency
+
+Meta have just </description>
+      <pubDate>2026-12-01T00:00:00Z</pubDate>
+      <guid isPermaLink="false">5c42028ff07e</guid>
+      <category>Ben Heath</category>
+    </item>
+    <item>
+      <title>[Google Ads] How to Create Funnel Reports in Google Analytics 4 (GA4)</title>
+      <link>https://www.youtube.com/watch?v=jDgKtK6xXJQ</link>
+      <description>Learn how to create funnel reports in Google Analytics 4 (GA4). In this step-by-step tutorial, you’ll build two Funnel Explorations to see how many users reach each step and where they drop off.
+
+First, we’ll create an ecommerce funnel using GA4 events. We’ll follow shoppers from viewing a product t</description>
+      <pubDate>2026-12-01T00:00:00Z</pubDate>
+      <guid isPermaLink="false">d57572186413</guid>
+      <category>Loves Data</category>
+    </item>
+    <item>
+      <title>[Google Ads] What this year’s Black Friday trends say about how people shop</title>
+      <link>https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp"&gt;This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts.</description>
+      <pubDate>2026-11-30T00:00:00Z</pubDate>
+      <guid isPermaLink="false">778c614673cf</guid>
+      <category>Google Ads Blog (公式)</category>
+    </item>
+    <item>
+      <title>[General] Promote Up to 5 Posts in a Single Ad</title>
+      <link>https://www.jonloomer.com/qvt/promote-up-to-5-posts/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/11/promote-up-to-5-posts-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="Promote Up to 5 Posts in a Single Ad" style="margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https:</description>
+      <pubDate>2026-11-30T00:00:00Z</pubDate>
+      <guid isPermaLink="false">998f0897ef55</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[General] Click Attribution Reporting Update Effective November 5th</title>
+      <link>https://www.jonloomer.com/qvt/click-attribution-reporting-update/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/11/click-attribution-reporting-update-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="Click Attribution Reporting Update Effective November 5th" style="margin-bottom: 15px;" decoding="as</description>
+      <pubDate>2026-11-30T00:00:00Z</pubDate>
+      <guid isPermaLink="false">9bf84e66012a</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[Google Ads] Why 90% of businesses fail at Google Ads</title>
+      <link>https://www.youtube.com/watch?v=L35LQbWtUAQ</link>
+      <description>👉 Request access to our NEW DDA Google Ads Tools here:  https://www.definedigitalacademy.com/dda-tools
+
+
+Get More help from Aaron with your Google Ads Campaigns:
+
+🤑 Apply for DDA: On Demand now and let's Grow your business with Google Ads together: https://www.definedigitalacademy.com/on-demand
+
+📱 G</description>
+      <pubDate>2026-11-30T00:00:00Z</pubDate>
+      <guid isPermaLink="false">a6cca79095cf</guid>
+      <category>Aaron Young (Define Digital Academy)</category>
+    </item>
+    <item>
+      <title>[Google Ads] ECのP-MAX、キャンペーンの切り分けで売上が約1.5倍になった事例｜成功・失敗した6つの施策</title>
+      <link>https://anagrams.jp/blog/pmax-campaign-segmentation/</link>
+      <description>&lt;p&gt;ECでは、Googleの配信面を横断して、自社商品の広告を出稿できるP-MAXを活用することが多いでしょう。 入札や配信先などは自動で最適化されるため、細かな調整が不要な一方、成果を伸ばす方法に悩むこ…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/pmax-campaign-segmentation/"&gt;ECのP-MAX、キャンペーンの切り分けで売上が約1.5倍になった事例｜成功・失敗した6つの施策&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム株式会社&lt;/a&gt;.&lt;</description>
+      <pubDate>2026-11-29T00:00:00Z</pubDate>
+      <guid isPermaLink="false">11dcf2be6dc1</guid>
+      <category>アナグラム ブログ</category>
+    </item>
+    <item>
+      <title>[Meta Ads] 「追加した広告のインプが出ない」を解消。Meta広告でクリエイティブの配信量をコントロールする3つの方法</title>
+      <link>https://www.kwm.co.jp/blog/meta-ad-creative-testing/</link>
+      <description>Meta 広告でクリエイティブのテストをするときに「配信量の偏り」で悩む方が多いのではないでしょうか。新しいバナーを追加しても、既存のバナーばかりに配信量が偏ってしまって新しいバナーの配信量が増えず、成果の良し悪しを判断 [&amp;#8230;]</description>
+      <pubDate>2026-11-29T00:00:00Z</pubDate>
+      <guid isPermaLink="false">074ba55b385f</guid>
+      <category>キーマケのブログ</category>
+    </item>
+    <item>
+      <title>[Google Ads] 【2026年最新】Microsoft広告の仕様変更まとめ。配信に影響する変更点を重要度別に解説</title>
+      <link>https://www.kwm.co.jp/blog/microsoft-ads-update-2026/</link>
+      <description>Microsoft 広告のアップデート対応、後回しにしていませんか？Microsoft 広告をサブ媒体と位置付け、検索キャンペーンの構成や広告文を Google 広告からインポートして運用している方も多いのではないでしょ [&amp;#8230;]</description>
+      <pubDate>2026-11-25T00:00:00Z</pubDate>
+      <guid isPermaLink="false">eed622dea1d1</guid>
+      <category>キーマケのブログ</category>
+    </item>
+    <item>
+      <title>[Google Ads] Free Cookie Banner with Google Tag Manager – Consent Mode v2 Setup</title>
+      <link>https://www.youtube.com/watch?v=c9uwoSYpMBE</link>
+      <description>Learn how to add a free, open source cookie banner to your website using Google Tag Manager (GTM). In this step-by-step tutorial, you’ll set up CookieConsent, connect it to Google Consent Mode v2, and configure a Google Analytics 4 (GA4) tag to respond to visitors’ consent choices.
+
+I’ll show you ho</description>
+      <pubDate>2026-11-25T00:00:00Z</pubDate>
+      <guid isPermaLink="false">1d43652dd56d</guid>
+      <category>Loves Data</category>
+    </item>
+    <item>
+      <title>[Google Ads] Will Your Geo Holdout Test Give You an Answer? How to Check Before You Run It</title>
+      <link>https://ppchero.com/will-your-geo-holdout-test-give-you-an-answer-how-to-check-before-you-run-it/</link>
+      <description>&lt;p&gt;Before you pause a channel for a geo holdout, check whether the result will be usable. Here is how to compare the noise to the effect, using a real PMAX test.&lt;/p&gt;
+&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/will-your-geo-holdout-test-give-you-an-answer-how-to-check-before-you</description>
+      <pubDate>2026-11-24T00:00:00Z</pubDate>
+      <guid isPermaLink="false">953aa733b36b</guid>
+      <category>PPC Hero (Brainlabs)</category>
+    </item>
+    <item>
+      <title>[General] Custom Attribution Setup in Events Manager</title>
+      <link>https://www.jonloomer.com/qvt/custom-attribution-setup/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/11/custom-attribution-setup-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="Custom Attribution Setup in Events Manager" style="margin-bottom: 15px;" decoding="async" loading="lazy" srcse</description>
+      <pubDate>2026-11-23T00:00:00Z</pubDate>
+      <guid isPermaLink="false">cb9d86b03853</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[General] First Impression Ads</title>
+      <link>https://www.jonloomer.com/qvt/first-impression-ads/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/11/first-impression-ads-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="First Impression Ads" style="margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://www.jonloomer.c</description>
+      <pubDate>2026-11-23T00:00:00Z</pubDate>
+      <guid isPermaLink="false">64e7abddce30</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[Google Ads] The Old Google Ads Structure Is Dead (Do This in 2027)</title>
+      <link>https://www.youtube.com/watch?v=F4RMNthmyLk</link>
+      <description>👉 Request access to our NEW DDA Google Ads Tools here:  https://www.definedigitalacademy.com/dda-tools
+
+
+Get More help from Aaron with your Google Ads Campaigns:
+
+🤑 Apply for DDA: On Demand now and let's Grow your business with Google Ads together: https://www.definedigitalacademy.com/on-demand
+
+📱 G</description>
+      <pubDate>2026-11-23T00:00:00Z</pubDate>
+      <guid isPermaLink="false">6be29720a353</guid>
+      <category>Aaron Young (Define Digital Academy)</category>
+    </item>
+    <item>
+      <title>[General] ChatGPT広告、約3か月でCV約10倍・CPA約3分の1になった事例。運用のポイントと向いている商材も紹介</title>
+      <link>https://anagrams.jp/blog/chatgpt-ads-cpa-improvement/</link>
+      <description>&lt;p&gt;2026年6月28日から、日本の事業者でも広告アカウントを作り、ChatGPT広告を配信できるようになりました。 事例がまだ少ないため、自社の商材で成果を見込めるのか、どう運用すればよいのか判断しにく…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/chatgpt-ads-cpa-improvement/"&gt;ChatGPT広告、約3か月でCV約10倍・CPA約3分の1になった事例。運用のポイントと向いている商材も紹介&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム株式</description>
+      <pubDate>2026-11-22T00:00:00Z</pubDate>
+      <guid isPermaLink="false">12ec30a0562a</guid>
+      <category>アナグラム ブログ</category>
+    </item>
+    <item>
+      <title>[General] The Claudit: Navigating the Rise of AI PPC Audits</title>
+      <link>https://ppchero.com/the-claudit-navigating-the-rise-of-ppc-audits/</link>
+      <description>&lt;p&gt;AI PPC audits can uncover valuable insights, but they often miss context, prioritise biased best practices, and overwhelm account managers. Here’s how to make them useful.&lt;/p&gt;
+&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/the-claudit-navigating-the-rise-of-ppc-audits/"&gt;The Clau</description>
+      <pubDate>2026-11-20T00:00:00Z</pubDate>
+      <guid isPermaLink="false">70e2370f2ffa</guid>
+      <category>PPC Hero (Brainlabs)</category>
+    </item>
+    <item>
+      <title>[Google Ads] Build strategic A/B tests to grow your ad performance.</title>
+      <link>https://blog.google/products/ads-commerce/ads-decoded-ab-testing/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2E7_Social_Share.max-600x600.format-webp.webp"&gt;Improve your Google Ads performance with expert A/B testing strategies. Master AI Max experiments and Smart Bidding with our latest guide. Listen now.</description>
+      <pubDate>2026-11-19T00:00:00Z</pubDate>
+      <guid isPermaLink="false">772891f90927</guid>
+      <category>Google Ads Blog (公式)</category>
+    </item>
+    <item>
+      <title>[Google Ads] How to Audit Your Google Ads Account (Step by Step)</title>
+      <link>https://www.youtube.com/watch?v=Ycz1rqtLypI</link>
+      <description>In this video, learn what a real Google Ads audit needs to include so you can find wasted spend, spot opportunities, and know what to fix first. Discover how to check your account against your business goals, why conversion tracking errors quietly drain budget, and how to tell the difference between</description>
+      <pubDate>2026-11-19T00:00:00Z</pubDate>
+      <guid isPermaLink="false">f595eeefba79</guid>
+      <category>Solutions 8</category>
+    </item>
+    <item>
+      <title>[Google Ads] Win the holiday shopping season with November’s Demand Gen Drop.</title>
+      <link>https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_November_2026.max-600x600.format-webp.webp"&gt;Take advantage of the holiday peak with YouTube’s November Demand Gen Drop.</description>
+      <pubDate>2026-11-18T00:00:00Z</pubDate>
+      <guid isPermaLink="false">864fdfffa3fe</guid>
+      <category>Google Ads Blog (公式)</category>
+    </item>
+    <item>
+      <title>[General] 広告運用者がMac1台でローカルLLMを自力で構築。機密データを守りながらCPA悪化を分析してみた</title>
+      <link>https://www.kwm.co.jp/blog/local-llm/</link>
+      <description>広告運用に18年以上携わり、2008年からキーワードマーケティングに在籍している小島です。 AI の進歩は凄まじいですよね。生活への浸透も進む一方、仕事での AI 利用は一部「ガチ勢」を除き、あまり進んでいないのではない [&amp;#8230;]</description>
+      <pubDate>2026-11-17T00:00:00Z</pubDate>
+      <guid isPermaLink="false">e2b30950f1d6</guid>
+      <category>キーマケのブログ</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Meta Ads Promotions and Email Sign-up Offers: What They Do and How to Turn Them Off</title>
+      <link>https://www.jonloomer.com/meta-ads-promotions-email-sign-up-offers/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="157" src="https://www.jonloomer.com/wp-content/uploads/2026/11/Meta-Ads-Promotions-Guide-300x157.png" class="attachment-medium size-medium wp-post-image" alt="Meta Ads Promotions and Email Sign-up Offers" style="margin-bottom: 15px;" decoding="async" loading="lazy" srcs</description>
+      <pubDate>2026-11-17T00:00:00Z</pubDate>
+      <guid isPermaLink="false">a55f0ec5cc71</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
+      <title>[Google Ads] A Simple Ad Copy Formula That Converts</title>
+      <link>https://www.youtube.com/watch?v=IXL4ATleR2c</link>
+      <description>Here's one of our favorite ad copy formulas: You + Outcome + When. It gives you a clean, scannable sentence structure that helps your audience understand the benefit right away, while keeping your copy grounded, specific, and concise. Examples: "You get fewer lost leads when routing updates in real </description>
+      <pubDate>2026-11-17T00:00:00Z</pubDate>
+      <guid isPermaLink="false">2fb134c7527d</guid>
+      <category>Solutions 8</category>
+    </item>
+    <item>
+      <title>[Google Ads] Stop Using Fluffy Words in Your Ads</title>
+      <link>https://www.youtube.com/watch?v=rSoiQ2wjgFg</link>
+      <description>Words like "better," "powerful," and "seamless" are used by every one of your competitors, so they say nothing. In this Short, learn how to swap flowery adjectives for specifics like time saved, volume, range, SLA, error rate, setup time, and payback window to make your conversion copy clearer and m</description>
+      <pubDate>2026-11-17T00:00:00Z</pubDate>
+      <guid isPermaLink="false">e85f220ec2d5</guid>
+      <category>Solutions 8</category>
+    </item>
+    <item>
+      <title>[Google Ads] How to find the best Black Friday deals and shop smarter</title>
+      <link>https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_herosocial_alt.max-600x600.format-webp.webp"&gt;Track price drops, organize your cart, and find thoughtful gifts faster this Black Friday and Cyber Monday with these Google tools.</description>
+      <pubDate>2026-11-16T00:00:00Z</pubDate>
+      <guid isPermaLink="false">7a1b84c11512</guid>
+      <category>Google Ads Blog (公式)</category>
+    </item>
+    <item>
+      <title>[General] Meta Simplifies Video Custom Audiences</title>
+      <link>https://www.jonloomer.com/qvt/video-custom-audiences/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/11/video-custom-audiences-changed-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="Meta Simplifies Video Custom Audiences" style="margin-bottom: 15px;" decoding="async" loading="lazy" src</description>
+      <pubDate>2026-11-16T00:00:00Z</pubDate>
+      <guid isPermaLink="false">b37ab5dc0e4d</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
     <item>
       <title>[Google Ads] The Google Ads Developer Blog is moving!</title>
       <link>http://ads-developers.googleblog.com/2026/11/the-google-ads-developer-blog-is-moving.html</link>
@@ -50,6 +692,23 @@ It opens with the channels: G</description>
       <pubDate>2026-11-15T00:00:00Z</pubDate>
       <guid isPermaLink="false">a799904ad2d7</guid>
       <category>Surfside PPC</category>
+    </item>
+    <item>
+      <title>[General] レスポンシブ広告だけではもったいない？固定サイズバナーを追加するメリットと配信事例</title>
+      <link>https://anagrams.jp/blog/fixed-size-banner-benefits-and-case-studies/</link>
+      <description>&lt;p&gt;ディスプレイ広告のクリエイティブを用意するとき、「レスポンシブ広告用の画像だけあれば十分」と考える方も多いのではないでしょうか。 レスポンシブ広告は、入稿した画像やテキストなどのアセットをもとに、配信…&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/fixed-size-banner-benefits-and-case-studies/"&gt;レスポンシブ広告だけではもったいない？固定サイズバナーを追加するメリットと配信事例&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム</description>
+      <pubDate>2026-11-15T00:00:00Z</pubDate>
+      <guid isPermaLink="false">39f2ac896517</guid>
+      <category>アナグラム ブログ</category>
+    </item>
+    <item>
+      <title>[Meta Ads] 広告運用者がMeta AIを使ってみた　バナー作成やレポート、施策立案でどこまで役立つ？</title>
+      <link>https://www.kwm.co.jp/blog/meta-ai/</link>
+      <description>Meta 広告を運用する中で、以下のようなお悩み、困りごとを感じたことはないでしょうか？ アップデートなども多く、運用が複雑な面もある Meta 広告ですが、AI を活用したターゲティングや予算の最適化など各種機能の導入 [&amp;#8230;]</description>
+      <pubDate>2026-11-15T00:00:00Z</pubDate>
+      <guid isPermaLink="false">2474d38e8a6b</guid>
+      <category>キーマケのブログ</category>
     </item>
     <item>
       <title>[Google Ads] Healthcare Marketing Strategies 2027 - Get More Patients</title>
@@ -256,696 +915,20 @@ Earlier this year, the&lt;a href="https://developers.google.com/google-ads/api?u
       <category>キーマケのブログ</category>
     </item>
     <item>
+      <title>[Meta Ads] 47 Meta Ads Creative Enhancements: What They Do and When to Turn Them Off</title>
+      <link>https://www.jonloomer.com/meta-ads-creative-enhancements/</link>
+      <description>&lt;div&gt;&lt;img width="300" height="157" src="https://www.jonloomer.com/wp-content/uploads/2026/11/Meta-Ads-Creative-Enhancements-Guide-300x157.png" class="attachment-medium size-medium wp-post-image" alt="47 Meta Ads Creative Enhancements: What They Do and When to Turn Them Off" style="margin-bottom: 15p</description>
+      <pubDate>2026-11-10T00:00:00Z</pubDate>
+      <guid isPermaLink="false">7053b81db413</guid>
+      <category>Jon Loomer Digital</category>
+    </item>
+    <item>
       <title>[Google Ads] Holiday 100: Your guide to this year’s top trending gifts</title>
       <link>https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/</link>
       <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog-cover_Holiday100_2026.max-600x600.format-webp.webp"&gt;Google’s Holiday 100 is here. Shop the gifts that are most popular this year and see the Search trends behind them.</description>
       <pubDate>2026-11-09T00:00:00Z</pubDate>
       <guid isPermaLink="false">3d4bef019bc4</guid>
       <category>Google Ads Blog (公式)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Expanding Teen Account Protections to Teens Around the World</title>
-      <link>https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/</link>
-      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/11/Expanding-Teen-Account-Protections-to-Teens-Around-the-World_thumbnail.gif?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-cont</description>
-      <pubDate>2026-11-09T00:00:00Z</pubDate>
-      <guid isPermaLink="false">f62bc17f45b2</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[TikTok Ads] ピザーラTikTok広告謝罪騒動はどうすればよかったのか</title>
-      <link>https://ppc-log.com/trouble/17431/</link>
-      <description>&lt;p&gt;&lt;img src="https://ppc-log.com/wp-content/uploads/2026/11/OGP-2-780x450.jpg" class="webfeedsFeaturedVisual" width="520" height="300" /&gt;&lt;/p&gt;株式会社フォーシーズが運営するピザーラにて、TVアニメ作品「Dr.STONE」とのコラボレーションにより、限定ピザなどが販売された。 同社の説明によると、このコラボレーションに関するTikTok広告で設定上のミスがあった ...</description>
-      <pubDate>2026-11-09T00:00:00Z</pubDate>
-      <guid isPermaLink="false">3a00b5bbe91c</guid>
-      <category>PPC-LOG (川手遼一)</category>
-    </item>
-    <item>
-      <title>[General] Measure Conversions on Customer Devices</title>
-      <link>https://www.jonloomer.com/qvt/measure-conversions-on-customer-devices/</link>
-      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/11/measure-conversions-on-customer-devices-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="" style="margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://www.jonloo</description>
-      <pubDate>2026-11-09T00:00:00Z</pubDate>
-      <guid isPermaLink="false">d17d96416d56</guid>
-      <category>Jon Loomer Digital</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Gender targeting removed from some Meta Ad campaigns!</title>
-      <link>https://www.youtube.com/watch?v=zwjdzi4U7m0</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-👉 Let my agency run your Meta ads for you: https://www.heathmedia.co.uk/agency
-
-Meta has decided to remove gender targeting as a hard targeting constraint. That is really going to affe</description>
-      <pubDate>2026-11-09T00:00:00Z</pubDate>
-      <guid isPermaLink="false">503c083f96ef</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[Google Ads] Stop Trusting Google Ads Data (Do THIS Instead)</title>
-      <link>https://www.youtube.com/watch?v=vJQPHAf2MBA</link>
-      <description>Get More help from Aaron with your Google Ads Campaigns:
-
-👉 Get Free Access to my "Keywords &amp; SWOT Analysis Tool for Google Ads" here: https://www.definedigitalacademy.com/claude-toolkit
-
-🤑 Get Started with "Google Ads Mastery" to get real support from me &amp; my team remember to use the coupon "YOUTUB</description>
-      <pubDate>2026-11-09T00:00:00Z</pubDate>
-      <guid isPermaLink="false">0ab46fda06a5</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Measure Conversions on Customer Devices</title>
-      <link>https://www.youtube.com/watch?v=KjmMbJhGQPQ</link>
-      <description>Measure conversions on customer devices starting November 12. Meta will begin to receive more conversion data from customer devices. Here are the details...</description>
-      <pubDate>2026-11-09T00:00:00Z</pubDate>
-      <guid isPermaLink="false">67dcff0182fd</guid>
-      <category>Jon Loomer</category>
-    </item>
-    <item>
-      <title>[General] AI時代、正解がない「クリエイティブ」で粋な仕事をするために</title>
-      <link>https://anagrams.jp/blog/tasteful-creative-work-in-ai-era/</link>
-      <description>&lt;p&gt;クリエイティブの品質って、一体何なのでしょうか。 日々、クリエイティブの制作やフィードバックに向き合っていると、ふと考えることがあります。いまや生成AIを使えば、一定水準のクリエイティブを短時間で、か…&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/tasteful-creative-work-in-ai-era/"&gt;AI時代、正解がない「クリエイティブ」で粋な仕事をするために&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム株式会社&lt;/a&gt;.&lt;/p&gt;</description>
-      <pubDate>2026-11-08T00:00:00Z</pubDate>
-      <guid isPermaLink="false">683b1bdd6140</guid>
-      <category>アナグラム ブログ</category>
-    </item>
-    <item>
-      <title>[General] アップデートで何が変わった？X広告で今使うべき機能や成果が変わった事例を紹介</title>
-      <link>https://www.kwm.co.jp/blog/examples-and-updates-for-x-ads/</link>
-      <description>「X 広告は認知やバズ狙いにはいいけれど、コンバージョンには繋がりにくい」こうしたイメージから、パフォーマンス目的での出稿をためらっていませんか？ しかし、2026年3月以降の大型アップデートによって、X 広告の配信ロジ [&amp;#8230;]</description>
-      <pubDate>2026-11-08T00:00:00Z</pubDate>
-      <guid isPermaLink="false">e6b35d0ade68</guid>
-      <category>キーマケのブログ</category>
-    </item>
-    <item>
-      <title>[Google Ads] Google Analytics Data Manager – New GA4 Feature Explained</title>
-      <link>https://www.youtube.com/watch?v=0SPwL5eM8cw</link>
-      <description>Learn about the new Data Manager in Google Analytics 4 (GA4). In this walkthrough, you’ll learn how to explore the data connection map, review your data streams and connected products, and avoid creating connections that could record conversions twice.
-
-I’ll show you where to find Data Manager in Go</description>
-      <pubDate>2026-11-08T00:00:00Z</pubDate>
-      <guid isPermaLink="false">2b9747e39b11</guid>
-      <category>Loves Data</category>
-    </item>
-    <item>
-      <title>[Meta Ads] I Ran Black Friday for 9-Figure Brands. Here’s the Playbook</title>
-      <link>https://www.youtube.com/watch?v=lbLUlP0tN1c</link>
-      <description>Thanks to Storyblocks for sponsoring this video! Save on an annual plan through my link: https://storyblocks.com/DaraDenney
-
-Build a Black Friday and Cyber Monday ad strategy around what already works. In this video, I break down how I approach BFCM offers, Meta ad creative, and holiday campaigns af</description>
-      <pubDate>2026-11-07T00:00:00Z</pubDate>
-      <guid isPermaLink="false">391f5cfd136c</guid>
-      <category>Dara Denney</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Design the Muse App, Just for You</title>
-      <link>https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/</link>
-      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/11/Design-the-Muse-App_Just-for-You_Thumbnail.gif?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/11/Design-t</description>
-      <pubDate>2026-11-06T00:00:00Z</pubDate>
-      <guid isPermaLink="false">98b74e9d454c</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[Google Ads] "Google Ads on Hard Mode" PPC Zone Dec2026 | Optmyzr, Cookiebot, Two Trees</title>
-      <link>https://www.youtube.com/watch?v=H19Gb3hKt08</link>
-      <description>PPC Zone tackles the toughest Google Ads challenges in B2B and restricted industries like law and healthcare.
-
-Join Matt Carter, Henry Bell, Pauline Jakober and host Jyll Saskin Gales for PPC Zone: Google Ads on "Hard" Mode. We'll be taking your questions at a live panel following the presentations.</description>
-      <pubDate>2026-11-06T00:00:00Z</pubDate>
-      <guid isPermaLink="false">c9e3c68d0027</guid>
-      <category>Jyll Saskin Gales (The Google Pro)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Give Your Muse a Voice</title>
-      <link>https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/</link>
-      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/11/Were-rolling-out-voice-and-expressive-avatars-in-the-Muse-app_Thumbnail.gif?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-con</description>
-      <pubDate>2026-11-05T00:00:00Z</pubDate>
-      <guid isPermaLink="false">9c1ad2623fff</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[Meta Ads] WhatsApp Events Brings People Together Beyond the Group Chat</title>
-      <link>https://about.fb.com/news/2026/11/whatsapp-events-brings-people-together-beyond-the-group-chat/</link>
-      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/11/WhatsApp-is-your-events-planning-lifesaver_Thumbnail-1.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026</description>
-      <pubDate>2026-11-05T00:00:00Z</pubDate>
-      <guid isPermaLink="false">62a92f5a3c6b</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[General] You Can Build an MMM for $100</title>
-      <link>https://ppchero.com/you-can-build-an-mmm-for-100-dollars/</link>
-      <description>&lt;p&gt;Some of the most powerful MMMs in the world are free. You just need a data scientist. And with Claude Code, now you have one. Find out how to get started today.&lt;/p&gt;
-&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/you-can-build-an-mmm-for-100-dollars/"&gt;You Can Build an MMM for $10</description>
-      <pubDate>2026-11-05T00:00:00Z</pubDate>
-      <guid isPermaLink="false">8525a1057875</guid>
-      <category>PPC Hero (Brainlabs)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Crazy new Meta ads trend...</title>
-      <link>https://www.youtube.com/watch?v=ty2C6YK5QC0</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-I never would have expected this Meta ads trend, but the data is clear.
-
-If you’re new here — I’m Ben Heath.
-
-I run Heath Media, a marketing agency that helps businesses scale using Me</description>
-      <pubDate>2026-11-05T00:00:00Z</pubDate>
-      <guid isPermaLink="false">e99c78f0cc56</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[Meta Ads] I produced AND launch 55 ads in JUST ONE DAY.</title>
-      <link>https://www.youtube.com/watch?v=QYDwWCWWFq8</link>
-      <description>Try Dropbox in ChatGPT with your team: https://bit.ly/daradenney</description>
-      <pubDate>2026-11-05T00:00:00Z</pubDate>
-      <guid isPermaLink="false">06453e6f4824</guid>
-      <category>Dara Denney</category>
-    </item>
-    <item>
-      <title>[Google Ads] The Google Ads "Starvation Trap" (And How to Beat High CPCs) [Inside Google Ads Ep 145]</title>
-      <link>https://www.youtube.com/watch?v=WXApnkaqMKA</link>
-      <description>When clicks cost $50 to $150 each, high CPCs aren't what kills your Google Ads campaigns; data starvation is. In Episode 145 of Inside Google Ads, host Jyll Saskin Gales explains how micro-managing low-volume accounts with restrictive match types and excessive negative keywords starves the algorithm</description>
-      <pubDate>2026-11-05T00:00:00Z</pubDate>
-      <guid isPermaLink="false">e38ba9a905d0</guid>
-      <category>Jyll Saskin Gales (The Google Pro)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Introducing Graph API v27.0 and Marketing API v27.0</title>
-      <link>https://developers.facebook.com/blog/post/2026/11/04/introducing-graph-api-v27-and-marketing-api-v27/</link>
-      <description>Graph API v27.0 and Marketing API v27.0 include new capabilities, deprecations, and breaking changes. Review the highlights below and visit the V27.0 changelog for the complete list of changes and details.</description>
-      <pubDate>2026-11-04T00:00:00Z</pubDate>
-      <guid isPermaLink="false">f7ae65d30a21</guid>
-      <category>Meta Developers Blog</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Your Extra Ad Sets Are Costing You 28% More</title>
-      <link>https://www.youtube.com/watch?v=tnSYNr5JnUQ</link>
-      <description>Buried in a holiday guide Meta clearly wrote with AI was one line worth pulling out. For years Jon has told advertisers to consolidate, but Meta never explained why it mattered, and now it finally has, with data behind it. Jon breaks down the simple way to tell if you're running too many ad sets, an</description>
-      <pubDate>2026-11-04T00:00:00Z</pubDate>
-      <guid isPermaLink="false">9cc3a534f517</guid>
-      <category>Jon Loomer</category>
-    </item>
-    <item>
-      <title>[General] The 2026 Holiday PPC Guide for B2B SaaS: Plan for January Pipeline, Not December Leads</title>
-      <link>https://ppchero.com/the-2026-holiday-ppc-guide-for-b2b-saas/</link>
-      <description>&lt;p&gt;Cheap December leads rarely become January pipeline. Here's how B2B SaaS teams should plan holiday PPC budgets, CRM signals and bidding for qualified demand.&lt;/p&gt;
-&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/the-2026-holiday-ppc-guide-for-b2b-saas/"&gt;The 2026 Holiday PPC Guide f</description>
-      <pubDate>2026-11-03T00:00:00Z</pubDate>
-      <guid isPermaLink="false">bc426f243239</guid>
-      <category>PPC Hero (Brainlabs)</category>
-    </item>
-    <item>
-      <title>[General] 5 Ways Meta Could Improve Audience Segments</title>
-      <link>https://www.jonloomer.com/meta-audience-segments/</link>
-      <description>&lt;div&gt;&lt;img width="300" height="157" src="https://www.jonloomer.com/wp-content/uploads/2026/11/Meta-Audience-Segments-Reporting-300x157.png" class="attachment-medium size-medium wp-post-image" alt="5 Ways Meta Could Improve Audience Segments" style="margin-bottom: 15px;" decoding="async" loading="lazy</description>
-      <pubDate>2026-11-03T00:00:00Z</pubDate>
-      <guid isPermaLink="false">7c240c24c449</guid>
-      <category>Jon Loomer Digital</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Breaking Facebook Ads News! HUGE Change!</title>
-      <link>https://www.youtube.com/watch?v=4eTmzmDLkjA</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-👉 Let my agency run your Meta ads for you: https://www.heathmedia.co.uk/agency
-
-👉 30% off Hyros for the first 15 people - get better Meta ad results with improved data accuracy: http:/</description>
-      <pubDate>2026-11-03T00:00:00Z</pubDate>
-      <guid isPermaLink="false">05c4ab014f40</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[Google Ads] Google Analytics 4 Tutorial for Beginners (Free Demo Account)</title>
-      <link>https://www.youtube.com/watch?v=gVRHTpndeD0</link>
-      <description>Learn how to use Google Analytics 4 with Google’s free demo account. In this beginner tutorial, you’ll practice with real ecommerce data from the Google Merchandise Store—no website or existing Google Analytics data needed.
-
-We’ll answer five practical questions: where your website visitors come fro</description>
-      <pubDate>2026-11-03T00:00:00Z</pubDate>
-      <guid isPermaLink="false">74db1dbca86a</guid>
-      <category>Loves Data</category>
-    </item>
-    <item>
-      <title>[General] Lookalike Audience Suggestions for Leads Campaigns</title>
-      <link>https://www.jonloomer.com/qvt/lookalike-audience-suggestions-leads-campaigns/</link>
-      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/10/lookalikes-suggestion-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="Lookalike Audience Suggestions for Leads Campaigns" style="margin-bottom: 15px;" decoding="async" loading="lazy" </description>
-      <pubDate>2026-11-02T00:00:00Z</pubDate>
-      <guid isPermaLink="false">2d10999d31fa</guid>
-      <category>Jon Loomer Digital</category>
-    </item>
-    <item>
-      <title>[Meta Ads] How I Build Landing Pages With AI (No Code)</title>
-      <link>https://www.youtube.com/watch?v=0pftPmTUx_s</link>
-      <description>Try Lovable to build your own AI-powered landing page: https://link.lovable.dev/qYZ5zQK
-
-Can a better landing page improve your Facebook ads results? I’m sharing how I used Lovable AI to rebuild my Shopify landing page and generate almost as many purchases with about $500 in ad spend as my first tes</description>
-      <pubDate>2026-11-02T00:00:00Z</pubDate>
-      <guid isPermaLink="false">8355a7055a03</guid>
-      <category>Dara Denney</category>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Performing Badly Lately? [Do this]</title>
-      <link>https://www.youtube.com/watch?v=zMlcOVE8C78</link>
-      <description>Are you ready to Scale your Business or Brand with Google Ads?
-
-👉 Apply for DDA: On Demand now and let's Grow your business with Google Ads together: https://www.definedigitalacademy.com/on-demand
-
-Get More help from Aaron with your Google Ads Campaigns:
-
-👉 Get Free Access to my "Keywords &amp; SWOT Ana</description>
-      <pubDate>2026-11-02T00:00:00Z</pubDate>
-      <guid isPermaLink="false">5c276d94669e</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Lookalike Audience Suggestions for Leads Campaigns</title>
-      <link>https://www.youtube.com/watch?v=788AvkEbZX4</link>
-      <description>Should you use lookalike audience suggestions? Meta has slowly deprioritized the use of audience suggestions, so this message for a leads campaign is significant.</description>
-      <pubDate>2026-11-02T00:00:00Z</pubDate>
-      <guid isPermaLink="false">19efb22be864</guid>
-      <category>Jon Loomer</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Meta広告 広告ごとに年齢・性別を設定できる機能が追加</title>
-      <link>https://anagrams.jp/blog/meta-ads-ad-level-age-and-gender-settings/</link>
-      <description>&lt;p&gt;Meta広告に、1つの広告セット内で画像・動画ごとに異なる年齢・性別を設定できる機能が追加されました。 これまでは、年齢や性別に合わせて広告素材を出し分けたい場合、広告セットを分けて配信するのが一般的…&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/meta-ads-ad-level-age-and-gender-settings/"&gt;Meta広告 広告ごとに年齢・性別を設定できる機能が追加&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム株式会社&lt;/a&gt;.&lt;/p&gt;</description>
-      <pubDate>2026-11-01T00:00:00Z</pubDate>
-      <guid isPermaLink="false">662629016939</guid>
-      <category>アナグラム ブログ</category>
-    </item>
-    <item>
-      <title>[Google Ads] Launching Structured Data Files v10.1</title>
-      <link>http://ads-developers.googleblog.com/2026/07/launching-structured-data-files-v101.html</link>
-      <description>&lt;p&gt;
-Today we’re announcing the general availability of &lt;a target="_blank" href="https://developers.google.com/display-video/api/structured-data-file/format?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-sdf-v10-launch-announcment&amp;utm_content=learnmore-refdocs&amp;utm_source=googleblog-ad</description>
-      <pubDate>2026-10-31T00:00:00Z</pubDate>
-      <guid isPermaLink="false">98b1e4853835</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Microsoft Ads] 2026 Microsoft Advertising Partner Awards: North America winners announced</title>
-      <link>https://about.ads.microsoft.com/en/blog/post/october-2026/2026-microsoft-advertising-partner-awards-north-america-winners-announced</link>
-      <description>Congratulations to the winners of the 2026 Microsoft Advertising Partner Awards in North America.</description>
-      <pubDate>2026-10-31T00:00:00Z</pubDate>
-      <guid isPermaLink="false">74adbede3a2f</guid>
-      <category>Microsoft Advertising Blog</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Add To Cart or Purchase event for Meta ads?</title>
-      <link>https://www.youtube.com/watch?v=uTQbky-V4xQ</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-Which conversion event should you optimise for with your Meta ads? Add To Cart or Purchase? Here's my answer...
-
-If you’re new here — I’m Ben Heath.
-
-I run Heath Media, a marketing age</description>
-      <pubDate>2026-10-30T00:00:00Z</pubDate>
-      <guid isPermaLink="false">979ae553403f</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[Meta Ads] but Dara, what about Breakthrough Advertising?!</title>
-      <link>https://www.youtube.com/watch?v=kNpEYz27lsg</link>
-      <description>but Dara, what about Breakthrough Advertising?!?
-
-love that book, and you SHOULD read it, however...
-
-let's not pretend like every AI hasn't also "read" that book.
-
-this is more a "maintaining your creativity" curriculum: 
-
-1. the artist’s way: less of a book, more of a lifestyle change. the only bo</description>
-      <pubDate>2026-10-30T00:00:00Z</pubDate>
-      <guid isPermaLink="false">e97703d619da</guid>
-      <category>Dara Denney</category>
-    </item>
-    <item>
-      <title>[Google Ads] Support for AI Content Labeling using the Campaign Manager and Display &amp; Video 360 APIs</title>
-      <link>http://ads-developers.googleblog.com/2026/07/support-for-ai-content-labeling-using.html</link>
-      <description>&lt;p&gt;
-As the use of AI becomes more prevalent, transparency is key. In the last week, we have launched updates in both the Campaign Manager 360 API and Display &amp; Video 360 API that add new optional fields to resources in both APIs, which allow you to label a creative or creative asset as having been c</description>
-      <pubDate>2026-10-29T00:00:00Z</pubDate>
-      <guid isPermaLink="false">e236452ab3cd</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[General] The Ultimate Guide to PPC Acronyms</title>
-      <link>https://ppchero.com/the-ultimate-guide-to-ppc-acronyms/</link>
-      <description>&lt;p&gt;From CPC to CTR, crack the code of PPC acronyms and get to grips with the jargon every advertiser should know. &lt;/p&gt;
-&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/the-ultimate-guide-to-ppc-acronyms/"&gt;The Ultimate Guide to PPC Acronyms&lt;/a&gt; first appeared on &lt;a rel="nofollow" href</description>
-      <pubDate>2026-10-29T00:00:00Z</pubDate>
-      <guid isPermaLink="false">824c4fa27801</guid>
-      <category>PPC Hero (Brainlabs)</category>
-    </item>
-    <item>
-      <title>[Google Ads] What’s Hiding in Your Google Ads "Other Search Terms"? [Inside Google Ads Ep 144]</title>
-      <link>https://www.youtube.com/watch?v=d2ESm_Eewdo</link>
-      <description>If you've ever looked at your search terms report in Google Ads and noticed a section labeled "other search terms" and thought, "Huh, what's going on here?" - then this is the episode for you! (Niche, I know). While there is no magic trick to completely override user privacy, host Jyll Saskin Gales </description>
-      <pubDate>2026-10-29T00:00:00Z</pubDate>
-      <guid isPermaLink="false">059d67721139</guid>
-      <category>Jyll Saskin Gales (The Google Pro)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] L’avenir appartient à tous: Meta et INCA s’associent pour soutenir les personnes aveugles, sourdes et aveugles ou ayant une basse vision au Canada</title>
-      <link>https://about.fb.com/news/2026/10/lavenir-appartient-a-tous-meta-et-inca-sassocient-pour-soutenir-les-personnes-aveugles-sourdes-et-aveugles-ou-ayant-une-basse-vision-au-canada/</link>
-      <description>&lt;p&gt;Nous croyons que l’avenir appartient à tous. C’est pourquoi Meta s’associe à INCA, un organisme à but non lucratif fondé en 1918 qui aide les personnes atteintes de cécité au Canada à réaliser leurs rê ves, afin de permettre à davantage de personnes aveugles, sourdes et aveugles ou ayant une bass</description>
-      <pubDate>2026-10-29T00:00:00Z</pubDate>
-      <guid isPermaLink="false">620c4ae3c189</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[Meta Ads] The Future Is for Everyone: Meta and CNIB Partner to Support Canadians Who Are Blind, Deafblind or Have Low Vision</title>
-      <link>https://about.fb.com/news/2026/10/the-future-is-for-everyone-meta-and-cnib-partner-to-support-canadians-who-are-blind-deafblind-or-have-low-vision/</link>
-      <description>&lt;p&gt;We believe the future is for everyone. That&amp;#8217;s why Meta is partnering with CNIB – a non-profit founded in 1918 that empowers Canadians impacted by blindness to live their dreams – to help bring the benefit of AI glasses to more Canadians who are blind, Deafblind or have low vision. The goal </description>
-      <pubDate>2026-10-29T00:00:00Z</pubDate>
-      <guid isPermaLink="false">b4fbe717e6f1</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[Google Ads] Passkey authentication requirement for the Google Ads API</title>
-      <link>http://ads-developers.googleblog.com/2026/07/passkey-authentication-requirement-for.html</link>
-      <description>&lt;p&gt;
-As part of improving security for Google Ads accounts, the &lt;a target="_blank" href="https://developers.google.com/google-ads/api?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-adsapi-passkeys-june2026&amp;utm_content=learnmore-api"&gt;Google Ads API&lt;/a&gt; will start requiring &lt;a target="_</description>
-      <pubDate>2026-10-28T00:00:00Z</pubDate>
-      <guid isPermaLink="false">4b5bee7959bf</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Muse Is Now Available in Singapore: The World’s First Personal AI Agent Built for Everyone</title>
-      <link>https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/</link>
-      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/10/Muse-16x9-SG.png?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/10/Muse-16x9-SG.png?w=1920 1920w, https:/</description>
-      <pubDate>2026-10-28T00:00:00Z</pubDate>
-      <guid isPermaLink="false">e030cbedaf6e</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[Microsoft Ads] Build, steer, and measure your campaigns with AI: What's new in Microsoft Advertising this October</title>
-      <link>https://about.ads.microsoft.com/en/blog/post/october-2026/build-steer-and-measure-your-campaigns-with-ai-whats-new-in-microsoft-advertising-this-october</link>
-      <description>The latest Microsoft Advertising updates that help advertisers grow results across campaigns.</description>
-      <pubDate>2026-10-28T00:00:00Z</pubDate>
-      <guid isPermaLink="false">c00c3ea36b39</guid>
-      <category>Microsoft Advertising Blog</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Run, Kill, or Scale: Discount offers, free trials, or money back guarantees</title>
-      <link>https://www.youtube.com/watch?v=TSPI_WTHM8Y</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-Which would you run, kill or scale - discount offers, free trials or money back guarantees. Here are my thoughts.
-
-If you’re new here — I’m Ben Heath.
-
-I run Heath Media, a marketing a</description>
-      <pubDate>2026-10-28T00:00:00Z</pubDate>
-      <guid isPermaLink="false">43bd269fcb73</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[Meta Ads] How to Plan Your Ads for BFCM</title>
-      <link>https://www.youtube.com/watch?v=t-Dlm8IMwvQ</link>
-      <description>With Black Friday and Cyber Monday coming up, the brands that stand out this year are already planning. But success rarely comes down to budget, and starting your ads cold on Black Friday is how most businesses fall behind. Jon walks through the four elements worth getting right now, the offer, the </description>
-      <pubDate>2026-10-28T00:00:00Z</pubDate>
-      <guid isPermaLink="false">78ac9753bd07</guid>
-      <category>Jon Loomer</category>
-    </item>
-    <item>
-      <title>[Google Ads] Ads in AI Mode expand to new markets.</title>
-      <link>https://blog.google/products/ads-commerce/ads-in-ai-mode-global/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ai_mode_global_ads_hero.max-600x600.format-webp.webp"&gt;Google is expanding AI Mode ads to 10 new countries, including Canada and India. See how these relevant sponsored results improve your search experience.</description>
-      <pubDate>2026-10-28T00:00:00Z</pubDate>
-      <guid isPermaLink="false">057859b24d91</guid>
-      <category>Google Ads Blog (公式)</category>
-    </item>
-    <item>
-      <title>[Google Ads] Adapt your ad strategy to meet the way people search today.</title>
-      <link>https://blog.google/products/ads-commerce/ads-decoded-podcast-search-data/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2E7_YT_thumbnail.max-600x600.format-webp.webp"&gt;Google's Ads Decoded podcast tells you how to make smarter marketing decisions using the latest data on how consumers search.</description>
-      <pubDate>2026-10-28T00:00:00Z</pubDate>
-      <guid isPermaLink="false">3e62fb6a1cbf</guid>
-      <category>Google Ads Blog (公式)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Meta Partners With Five US Universities to Accelerate Medical and Scientific Breakthroughs</title>
-      <link>https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs/</link>
-      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/10/Meta-Partners-With-Five-US-Universities-to-Accelerate-Medical-and-Scientific-Breakthroughs_Thumbnail.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset</description>
-      <pubDate>2026-10-28T00:00:00Z</pubDate>
-      <guid isPermaLink="false">f11c9b3bfc58</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[Microsoft Ads] Getting Started With Microsoft Advertising</title>
-      <link>https://ppchero.com/get-started-with-microsoft-advertising/</link>
-      <description>&lt;p&gt;Learn how to get started with Microsoft Advertising, from setting up search campaigns to understanding match types, platform differences and targeting opportunities.&lt;/p&gt;
-&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/get-started-with-microsoft-advertising/"&gt;Getting Started With </description>
-      <pubDate>2026-10-27T00:00:00Z</pubDate>
-      <guid isPermaLink="false">6b073b221669</guid>
-      <category>PPC Hero (Brainlabs)</category>
-    </item>
-    <item>
-      <title>[General] Meta Clarifies Upcoming Placement Control Changes</title>
-      <link>https://www.jonloomer.com/meta-placement-control-changes/</link>
-      <description>&lt;div&gt;&lt;img width="300" height="157" src="https://www.jonloomer.com/wp-content/uploads/2026/10/Meta-Placement-Control-Changes-300x157.png" class="attachment-medium size-medium wp-post-image" alt="Meta Clarifies Upcoming Placement Control Changes" style="margin-bottom: 15px;" decoding="async" srcset="h</description>
-      <pubDate>2026-10-27T00:00:00Z</pubDate>
-      <guid isPermaLink="false">953fe70163aa</guid>
-      <category>Jon Loomer Digital</category>
-    </item>
-    <item>
-      <title>[Meta Ads] This new Facebook Ads trend is crazy...</title>
-      <link>https://www.youtube.com/watch?v=2VWnj9C9PvQ</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-I'm seeing a new Facebook ads trend right now that I never would have predicted a few years. Facebook ad creative strategy has been heading in one direction for nearly a decade. But no</description>
-      <pubDate>2026-10-27T00:00:00Z</pubDate>
-      <guid isPermaLink="false">617a669e7324</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[General] Ads Super Burst, First Impression Ads, and Aggregated View Time</title>
-      <link>https://www.jonloomer.com/qvt/ads-super-burst-first-impression-ads-aggregated-view-time/</link>
-      <description>&lt;div&gt;&lt;img width="300" height="533" src="https://www.jonloomer.com/wp-content/uploads/2026/10/meta-ads-updates-2-300x533.png" class="attachment-medium size-medium wp-post-image" alt="Ads Super Burst, First Impression Ads, and Aggregated View Time" style="margin-bottom: 15px;" decoding="async" fetchpr</description>
-      <pubDate>2026-10-26T00:00:00Z</pubDate>
-      <guid isPermaLink="false">667790a80c9c</guid>
-      <category>Jon Loomer Digital</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Tired of Meta spending all your budget on existing customers?</title>
-      <link>https://www.youtube.com/watch?v=2vHGIQ0J2ao</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-If you're tired of Meta spending too much of your budget on existing customers, we now have a solution. You can force Meta to spend a lot more of your ad budget on new audiences and in</description>
-      <pubDate>2026-10-26T00:00:00Z</pubDate>
-      <guid isPermaLink="false">a481bc0988ff</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Watch me Build a $1M m Brand from 0 (Ep 1)</title>
-      <link>https://www.youtube.com/watch?v=A62RtiS2GzM</link>
-      <description>Try SuperscaleAI now: https://get.superscale.ai/dara
-
-I’m rebuilding my entire creative strategy process using AI tools like Claude and Superscale while documenting my journey to build a $1M/month brand from scratch.
-
-After spending nearly $2,000 testing 55 Meta ad creatives for my new brand, Mornin</description>
-      <pubDate>2026-10-26T00:00:00Z</pubDate>
-      <guid isPermaLink="false">4c71b4f3e172</guid>
-      <category>Dara Denney</category>
-    </item>
-    <item>
-      <title>[Google Ads] We Analyzed 305 Google Ads Campaigns... Here’s What We Found</title>
-      <link>https://www.youtube.com/watch?v=bSig3p8tiyk</link>
-      <description>Are you ready to Scale your Business or Brand with Google Ads?
-
-👉 Apply for DDA: On Demand now and let's Grow your business with Google Ads together: https://www.definedigitalacademy.com/on-demand
-
-Get More help from Aaron with your Google Ads Campaigns:
-
-👉 Get Free Access to my "Keywords &amp; SWOT Ana</description>
-      <pubDate>2026-10-26T00:00:00Z</pubDate>
-      <guid isPermaLink="false">41f6dbce2ded</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] Ads Super Burst, First Impression Ads, and Aggregated View Time</title>
-      <link>https://www.youtube.com/watch?v=GIdGQYgALJA</link>
-      <description>Meta announced three new features at the Brand Building Summit: Ads Super Burst, First Impression Ads, and Aggregated View Time. Here are the details...</description>
-      <pubDate>2026-10-26T00:00:00Z</pubDate>
-      <guid isPermaLink="false">41426b426732</guid>
-      <category>Jon Loomer</category>
-    </item>
-    <item>
-      <title>[Google Ads] Shopify Server-Side Tracking Made Easy (No Coding Required)</title>
-      <link>https://www.youtube.com/watch?v=V618JfMX5h4</link>
-      <description>Learn how to set up server-side tracking for Shopify without writing any code.
-
-WeltPixel Conversion Tracking: https://lovesdata.co/weltpixel
-
-In this step-by-step tutorial, you'll learn how to send Shopify purchases to Google Analytics using WeltPixel Conversion Tracking, helping you improve the ac</description>
-      <pubDate>2026-10-26T00:00:00Z</pubDate>
-      <guid isPermaLink="false">13cab32585b8</guid>
-      <category>Loves Data</category>
-    </item>
-    <item>
-      <title>[Meta Ads] New on Social Technologies MCP</title>
-      <link>https://developers.facebook.com/blog/post/2026/10/26/new-on-social-technologies-mcp/</link>
-      <description>Create and configure Meta apps with Social Technologies MCP. Use your AI agent to link Business Portfolios and add use cases like WhatsApp Business messaging.</description>
-      <pubDate>2026-10-26T00:00:00Z</pubDate>
-      <guid isPermaLink="false">8d625a0cb791</guid>
-      <category>Meta Developers Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] ‼️Important Oct 29th update for Google Ads practitioners</title>
-      <link>https://www.youtube.com/watch?v=H-2W_VnbWYU</link>
-      <description>Visit https://learn.jyll.ca/live for more info! 
-
-Inside Google Ads Live Toronto
-Google Ads conference in Toronto
-October 29th, 2026 at the CN Tower</description>
-      <pubDate>2026-10-25T00:00:00Z</pubDate>
-      <guid isPermaLink="false">bc22d12c49e7</guid>
-      <category>Jyll Saskin Gales (The Google Pro)</category>
-    </item>
-    <item>
-      <title>[General] 越境ECを始める前に海外で売れるかを調べるには？ソーシャルリスニングで見ておくべき4つのチャネル</title>
-      <link>https://anagrams.jp/blog/social-listening-for-cross-border-ec/</link>
-      <description>&lt;p&gt;日本のEC事業者が海外進出を決めたとき、以下の施策を検討することが多いでしょう。 どれも価値のある施策ですが、これらに先に取り組むのは、土台なしに家を建てるようなものです。 まず考えたいのは、「そもそ…&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://anagrams.jp/blog/social-listening-for-cross-border-ec/"&gt;越境ECを始める前に海外で売れるかを調べるには？ソーシャルリスニングで見ておくべき4つのチャネル&lt;/a&gt; first appeared on &lt;a href="https://anagrams.jp"&gt;アナグラム</description>
-      <pubDate>2026-10-25T00:00:00Z</pubDate>
-      <guid isPermaLink="false">5fa8c917ddf4</guid>
-      <category>アナグラム ブログ</category>
-    </item>
-    <item>
-      <title>[Google Ads] July 2026 update to the Display &amp; Video 360 API</title>
-      <link>http://ads-developers.googleblog.com/2026/07/july-2026-update-to-display-video-360.html</link>
-      <description>&lt;p&gt;
-Today we’re launching the July 2026 update to the Display &amp; Video 360 API. This update includes the following:
-&lt;/p&gt;&lt;ul&gt;
-
-&lt;li&gt;Added a new &lt;code&gt;syntheticContentAttestationStatus&lt;/code&gt; field to &lt;code&gt;&lt;a target="_blank" href="https://developers.google.com/display-video/api/reference/rest/v4/advert</description>
-      <pubDate>2026-10-24T00:00:00Z</pubDate>
-      <guid isPermaLink="false">24606ba7a54a</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] Announcing beta launch of Display &amp; Video 360 API v5</title>
-      <link>http://ads-developers.googleblog.com/2026/10/announcing-beta-launch-of-display-video.html</link>
-      <description>&lt;p&gt;
-We’re pleased to announce that &lt;a target="_blank" href="https://developers.google.com/display-video/api/reference/rest/v5?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-dv360api-v5-beta-launch&amp;utm_content=learnmore-refdocs"&gt;Display &amp; Video 360 API v5&lt;/a&gt; is available in public be</description>
-      <pubDate>2026-10-23T00:00:00Z</pubDate>
-      <guid isPermaLink="false">795569aa2b95</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] Announcing v25 of the Google Ads API</title>
-      <link>http://ads-developers.googleblog.com/2026/07/announcing-v25-of-google-ads-api.html</link>
-      <description>&lt;p&gt;
-Today, we’re announcing the v25 release of the &lt;a target="_blank" href="https://developers.google.com/google-ads/api?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-adsapi-release-v25&amp;utm_content=learnmore-api"&gt;Google Ads API&lt;/a&gt;. This major release brings support for new reportin</description>
-      <pubDate>2026-10-23T00:00:00Z</pubDate>
-      <guid isPermaLink="false">354d986348fb</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Microsoft Ads] 2026 Microsoft Advertising Partner Awards: APAC winners announced</title>
-      <link>https://about.ads.microsoft.com/en/blog/post/october-2026/2026-microsoft-advertising-partner-awards-apac-winners-announced</link>
-      <description>Congratulations to the winners of the 2026 Microsoft Advertising Partner Awards in the Asia Pacific region.</description>
-      <pubDate>2026-10-23T00:00:00Z</pubDate>
-      <guid isPermaLink="false">999704caf150</guid>
-      <category>Microsoft Advertising Blog</category>
-    </item>
-    <item>
-      <title>[Meta Ads] New Tools for the Admins Who Build Communities on Forum</title>
-      <link>https://about.fb.com/news/2026/10/new-tools-for-the-admins-who-build-communities-on-forum/</link>
-      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/10/New-Tools-for-the-Admins-Who-Build-Communities-on-Forum-_thumbnail.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/</description>
-      <pubDate>2026-10-23T00:00:00Z</pubDate>
-      <guid isPermaLink="false">2eb79d098570</guid>
-      <category>Meta Newsroom</category>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Smart Bidding Going Into 2027- Surfside PPC Podcast Episode 33</title>
-      <link>https://www.youtube.com/watch?v=-azBf36zM_w</link>
-      <description>Google Ads smart bidding changed on August 17, 2026, and it changed how I bid. Google used to try to beat the target you set. Now it tries to hit it. A $10 target CPA that used to come in at $5 will land closer to $10. This episode covers all four smart bidding strategies, how to set them up, and wh</description>
-      <pubDate>2026-10-23T00:00:00Z</pubDate>
-      <guid isPermaLink="false">4c96fedcbaf8</guid>
-      <category>Surfside PPC</category>
-    </item>
-    <item>
-      <title>[Google Ads] Google Ads Smart Bidding Going Into 2027- Surfside PPC Podcast Episode 33</title>
-      <link>https://www.youtube.com/watch?v=eioUSqaOPMQ</link>
-      <description>Google Ads smart bidding changed on August 17, 2026, and it changed how I bid. Google used to try to beat the target you set. Now it tries to hit it. A $10 target CPA that used to come in at $5 will land closer to $10. This episode covers all four smart bidding strategies, how to set them up, and wh</description>
-      <pubDate>2026-10-23T00:00:00Z</pubDate>
-      <guid isPermaLink="false">17ba786bffc6</guid>
-      <category>Surfside PPC</category>
-    </item>
-    <item>
-      <title>[Google Ads] Upcoming changes to image extraction in Performance Max campaigns starting December 4, 2026</title>
-      <link>http://ads-developers.googleblog.com/2026/10/upcoming-changes-to-image-extraction-in.html</link>
-      <description>&lt;p&gt;
-Starting &lt;strong&gt;December 4, 2026&lt;/strong&gt;, image extraction (&lt;code&gt;&lt;a target="_blank" href="https://developers.google.com/google-ads/api/reference/rpc/latest/AssetAutomationTypeEnum.AssetAutomationType?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-pmax-image-extraction-dec2026&amp;</description>
-      <pubDate>2026-10-22T00:00:00Z</pubDate>
-      <guid isPermaLink="false">4e1123279168</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[General] AI Won’t Save You Time. Not at First. A PPC Experts AI Journey</title>
-      <link>https://ppchero.com/ai-wont-save-you-time-not-at-first-a-ppc-experts-ai-journey/</link>
-      <description>&lt;p&gt;A PPC expert shares her honest AI learning journey, why mastering AI is about progress, not speed, and why it's perfectly OK if you feel left behind right now.&lt;/p&gt;
-&lt;p&gt;&amp;lt;p&amp;gt;The post &lt;a rel="nofollow" href="https://ppchero.com/ai-wont-save-you-time-not-at-first-a-ppc-experts-ai-journey/"&gt;AI Won</description>
-      <pubDate>2026-10-22T00:00:00Z</pubDate>
-      <guid isPermaLink="false">7307028df114</guid>
-      <category>PPC Hero (Brainlabs)</category>
-    </item>
-    <item>
-      <title>[Google Ads] The #1 New Customer Acquisition Mistake in Google Ads [Inside Google Ads Episode 143]</title>
-      <link>https://www.youtube.com/watch?v=eye3GKm_5ag</link>
-      <description>Customer Lifecycle Goals are one of the most misused features in Google Ads - and Google Ads Coach Jyll Saskin Gales has had enough! In episode 143 of the Inside Google Ads podcast, Jyll breaks down the good, the bad, and the ugly truth about Customer Lifecycle Goals. From New Customer Acquisition (</description>
-      <pubDate>2026-10-22T00:00:00Z</pubDate>
-      <guid isPermaLink="false">55b2df1fdde6</guid>
-      <category>Jyll Saskin Gales (The Google Pro)</category>
-    </item>
-    <item>
-      <title>[Meta Ads] 27 Meta ad formats you've never used...</title>
-      <link>https://www.youtube.com/watch?v=E1OMpQ9M-8c</link>
-      <description>👉 Check out my NEW Meta Ads course &amp; community with weekly live Q&amp;As with me: https://www.skool.com/benheath/about
-
-In this video I run through 27 Meta ad formats you have probably never heard of and almost certainly have never used. But there's every chance these can deliver results.
-
-If you’re new</description>
-      <pubDate>2026-10-22T00:00:00Z</pubDate>
-      <guid isPermaLink="false">c798d266b7cc</guid>
-      <category>Ben Heath</category>
-    </item>
-    <item>
-      <title>[Google Ads] How Many Google Ads Campaigns do you need?</title>
-      <link>https://www.youtube.com/watch?v=olNPbTujbVY</link>
-      <description>More campaigns does not mean better results in Google Ads.
-
-There’s no magic number. It all comes back to what’s best for your business.
-
-So when should you actually split a campaign out? I look at four reasons.
-
-First, products or keywords. Just stay sensitive to conversions. Ideally you want at le</description>
-      <pubDate>2026-10-22T00:00:00Z</pubDate>
-      <guid isPermaLink="false">5a8857e709cc</guid>
-      <category>Aaron Young (Define Digital Academy)</category>
-    </item>
-    <item>
-      <title>[Google Ads] New bidding and budgeting tools can transform your upcoming holiday ad strategy.</title>
-      <link>https://blog.google/products/ads-commerce/holiday-shopping-bidding-budgeting/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2E6_thumbnail.max-600x600.format-webp.webp"&gt;Get actionable insights on bidding and budgeting tools in the latest episode of Google's "Ads Decoded" podcast.</description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">79d0c10577b5</guid>
-      <category>Google Ads Blog (公式)</category>
-    </item>
-    <item>
-      <title>[Google Ads] Enabling Local Inventory Ads by Default for Shopping Campaigns starting on August 31, 2026</title>
-      <link>http://ads-developers.googleblog.com/2026/07/enabling-local-inventory-ads-by-default.html</link>
-      <description>&lt;h2&gt;What is changing?&lt;/h2&gt;
-
-
-&lt;p&gt;
-On &lt;strong&gt;August 31, 2026, &lt;/strong&gt;we are aligning &lt;a target="_blank" href="https://developers.google.com/google-ads/api/docs/shopping-ads/create-campaign?utm_campaign=adr-default-lia-aug2026&amp;utm_source=googleblog-adsdevs&amp;utm_medium=blog"&gt;Shopping campaigns&lt;/a&gt; wit</description>
-      <pubDate>2026-10-21T00:00:00Z</pubDate>
-      <guid isPermaLink="false">a70ff918af47</guid>
-      <category>Google Ads Developer Blog</category>
     </item>
   </channel>
 </rss>
