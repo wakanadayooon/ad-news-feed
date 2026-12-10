@@ -5,8 +5,119 @@
     <link>https://wakanadayooon.github.io/ad-news-feed</link>
     <description>広告プラットフォーム最新情報の自動収集フィード</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:38:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:26:33 +0000</lastBuildDate>
     <atom:link href="https://wakanadayooon.github.io/ad-news-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Google Ads] Google Ads API v22 sunset reminder</title>
+      <link>http://ads-developers.googleblog.com/2026/09/google-ads-api-v22-sunset-reminder.html</link>
+      <description>&lt;p&gt;
+Google Ads API v22 will &lt;a target="_blank" href="https://developers.google.com/google-ads/api/docs/sunset-dates?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-v22-sunset&amp;utm_content=readmore-deprecationandsunset"&gt;sunset&lt;/a&gt; on October 7, 2026. Starting on this date, all v22 API r</description>
+      <pubDate>2026-12-10T00:00:00Z</pubDate>
+      <guid isPermaLink="false">b061c6db58e9</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Google Ads] Making Google Ads More Secure with Updates to Developer Policies</title>
+      <link>http://ads-developers.googleblog.com/2026/08/making-google-ads-more-secure-with.html</link>
+      <description>&lt;p&gt;
+We are updating our &lt;a target="_blank" href="https://support.google.com/adspolicy/answer/6169371?hl=en"&gt;Google Ads Developer Policies&lt;/a&gt; formerly the “Google Ads API Policy”, to support developers in building robust, high-quality integrations as new AI capabilities continue to shape the adverti</description>
+      <pubDate>2026-12-10T00:00:00Z</pubDate>
+      <guid isPermaLink="false">32bc3875a92c</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Google Ads] October 2026 changes to the Display &amp; Video 360 API and Structured Data Files</title>
+      <link>http://ads-developers.googleblog.com/2026/08/october-2026-changes-to-display-video.html</link>
+      <description>&lt;p&gt;
+Today we’re announcing three unversioned changes to the Display &amp; Video 360 API and Structured Data Files that will take effect in &lt;strong&gt;October 2026 &lt;/strong&gt;and may impact your existing integrations.
+&lt;/p&gt;
+&lt;p&gt;
+These changes will take place on the following dates and have been fully detailed o</description>
+      <pubDate>2026-12-10T00:00:00Z</pubDate>
+      <guid isPermaLink="false">45f2f911d4ef</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Google Ads] Google Ads API Developer Assistant v4.0.0</title>
+      <link>http://ads-developers.googleblog.com/2026/08/google-ads-api-developer-assistant-v400.html</link>
+      <description>&lt;p&gt;
+A major release of the &lt;strong&gt;&lt;a target="_blank" href="https://github.com/googleads/google-ads-api-developer-assistant"&gt;Google Ads API Developer Assistant&lt;/a&gt;&lt;/strong&gt; is now available. This release transitions the assistant from a standalone project setup to a unified plugin architecture desig</description>
+      <pubDate>2026-12-10T00:00:00Z</pubDate>
+      <guid isPermaLink="false">4ca89d73dca8</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Google Ads] Announcing v25.1 of the Google Ads API</title>
+      <link>http://ads-developers.googleblog.com/2026/08/announcing-v251-of-google-ads-api.html</link>
+      <description>&lt;p&gt;
+Today we are announcing the release of v25.1 of the &lt;a href="https://developers.google.com/google-ads/api?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-adsapi-release-v25&amp;utm_content=learnmore-api"&gt;Google Ads API&lt;/a&gt;. To use the new capabilities, you must upgrade your &lt;a href="h</description>
+      <pubDate>2026-12-10T00:00:00Z</pubDate>
+      <guid isPermaLink="false">bd0a4e4d1336</guid>
+      <category>Google Ads Developer Blog</category>
+    </item>
+    <item>
+      <title>[Microsoft Ads] GEO in 2026: What's changed, what still works</title>
+      <link>https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works</link>
+      <description>Learn what still works in GEO, what has changed, and how Bing Webmaster Tools and Microsoft Clarity can help.</description>
+      <pubDate>2026-12-10T00:00:00Z</pubDate>
+      <guid isPermaLink="false">22b05085b7f0</guid>
+      <category>Microsoft Advertising Blog</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms</title>
+      <link>https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/201126-IG004-ReelTalk-ANDERSEN-0024-1.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/12/201126-IG004-</description>
+      <pubDate>2026-12-09T00:00:00Z</pubDate>
+      <guid isPermaLink="false">57a5fd365a33</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Helping Older Adults Stay Safe From Scams</title>
+      <link>https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/</link>
+      <description>&lt;div&gt;&lt;img width="890" height="501" src="https://about.fb.com/wp-content/uploads/2026/12/ASA-Scams_Thumbnail-1.jpg?fit=890%2C501" class="attachment-large size-large wp-post-image" alt="" style="margin-bottom: 15px;" srcset="https://about.fb.com/wp-content/uploads/2026/12/ASA-Scams_Thumbnail-1.jpg?w=1</description>
+      <pubDate>2026-12-09T00:00:00Z</pubDate>
+      <guid isPermaLink="false">d0ebee7a7320</guid>
+      <category>Meta Newsroom</category>
+    </item>
+    <item>
+      <title>[Meta Ads] Creative strategists: in 2027 we need to spend WAY more time on landing pages.</title>
+      <link>https://www.youtube.com/watch?v=GtHtypvmbn8</link>
+      <description>We’ll develop dozens of iterations of an ad based on different personas, desires, and pain points…
+
+And then send all of that traffic to the exact same page.
+
+One of the things I wanted to experiment with for my own eComm brand was how quickly I could develop and test landing pages using @claude.
+
+A</description>
+      <pubDate>2026-12-09T00:00:00Z</pubDate>
+      <guid isPermaLink="false">8f567828d30e</guid>
+      <category>Dara Denney</category>
+    </item>
+    <item>
+      <title>[Google Ads] $142 for One Click: Google Ads for Injury Lawyers #Shorts</title>
+      <link>https://www.youtube.com/watch?v=p975AAYp8lE</link>
+      <description>Full breakdown: what PPC clicks cost and how budget changes results 👉 https://youtu.be/C7yW8w7orv4
+#googleads #lawfirmmarketing #ppc</description>
+      <pubDate>2026-12-09T00:00:00Z</pubDate>
+      <guid isPermaLink="false">681fe7f84a3e</guid>
+      <category>Surfside PPC</category>
+    </item>
+    <item>
+      <title>[Meta Ads] The 15 Troubleshooting Steps for Leads Campaigns</title>
+      <link>https://www.youtube.com/watch?v=YFenekFn6kk</link>
+      <description>Leads are easy to get. Qualified leads are the whole game. This is the companion to last week's sales checklist, built for the different challenges of lead generation. Jon runs through 15 questions to diagnose a struggling leads campaign, from cheap leads that never convert to what happens after the</description>
+      <pubDate>2026-12-09T00:00:00Z</pubDate>
+      <guid isPermaLink="false">8697c16cb74a</guid>
+      <category>Jon Loomer</category>
+    </item>
+    <item>
+      <title>[Google Ads] Google Tag Manager: NEW Geographic Variables (Fire Tags by Location)</title>
+      <link>https://www.youtube.com/watch?v=jY6rS5-8_ww</link>
+      <description>Learn how to use the new geographic variables in Google Tag Manager (GTM) to fire tags based on someone's country or region. In this step-by-step tutorial, you'll learn how to use the Visitor Country, Visitor Region, and Geographic Match variables without needing to set up a separate solution to ide</description>
+      <pubDate>2026-12-09T00:00:00Z</pubDate>
+      <guid isPermaLink="false">666175c8c87b</guid>
+      <category>Loves Data</category>
+    </item>
     <item>
       <title>[Google Ads] See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
       <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
@@ -821,114 +932,6 @@ No one talk</description>
       <pubDate>2026-11-11T00:00:00Z</pubDate>
       <guid isPermaLink="false">fa5a794f3779</guid>
       <category>Jon Loomer</category>
-    </item>
-    <item>
-      <title>[Google Ads] Display targeting changes in Demand Gen campaigns starting the week of December 1, 2026</title>
-      <link>http://ads-developers.googleblog.com/2026/11/display-targeting-changes-in-demand-gen.html</link>
-      <description>&lt;p&gt;
-Starting the week of December 1, 2026, campaign-level Display targeting (&lt;code&gt;&lt;a href="https://developers.google.com/google-ads/api/reference/rpc/latest/Campaign.NetworkSettings#target_content_network"&gt;network_settings.target_content_network&lt;/a&gt;&lt;/code&gt;) will default to enabled (&lt;code&gt;true&lt;/code</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">72ce8bfc576b</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] Prepare for CocoaPods read-only mode: Migrate your iOS apps to Swift Package Manager</title>
-      <link>http://ads-developers.googleblog.com/2026/11/prepare-for-cocoapods-read-only-mode.html</link>
-      <description>&lt;p&gt;
-On &lt;strong&gt;December 2, 2026&lt;/strong&gt;, the &lt;a href="https://blog.cocoapods.org/CocoaPods-Specs-Repo/"&gt;CocoaPods Specs repository&lt;/a&gt; will permanently transition to read-only mode. As a result, we will no longer publish new versions of the Google Mobile Ads SDK or mediation adapters for iOS to Coc</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">908b22464729</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] Data Manager API now supports Google Ads call conversions and row-level diagnostics</title>
-      <link>http://ads-developers.googleblog.com/2026/11/data-manager-api-now-supports-google.html</link>
-      <description>&lt;p&gt;
-  The
-  &lt;a
-    href="https://developers.google.com/data-manager/api/reference?utm_campaign=adr-dm-api-r8&amp;utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_content=learnmore-changelog#2026-11-04_v19"
-    &gt;latest release&lt;/a
-  &gt;
-  of the Data Manager API adds support for Google Ads call conversions</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">f86080edfafb</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] Upcoming changes to multi-party approvals in the Google Ads API</title>
-      <link>http://ads-developers.googleblog.com/2026/11/upcoming-changes-to-multi-party.html</link>
-      <description>&lt;p&gt;
-Earlier this year, the&lt;a href="https://developers.google.com/google-ads/api?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-adsapi-mpa-changes&amp;utm_content=learnmore-guide"&gt; Google Ads API&lt;/a&gt; started &lt;a href="https://ads-developers.googleblog.com/2026/06/multi-party-approvals-in-g</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">e2556dea1329</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] Data Manager API updates: RemoveAllAudienceMembers method, ingestion field warnings, expanded address data</title>
-      <link>http://ads-developers.googleblog.com/2026/07/data-manager-api-updates.html</link>
-      <description>&lt;p&gt;
-  The &lt;a href="https://developers.google.com/data-manager/api/reference?utm_source=googleblog-adsdevs&amp;utm_medium=blog&amp;utm_campaign=adr-dm-api-r6&amp;utm_content=learnmore-changelog#2026-07-30_v18"&gt;latest release of the Data Manager API&lt;/a&gt;
-  introduces features that simplify
-  audience management, e</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">f19351ff237f</guid>
-      <category>Google Ads Developer Blog</category>
-    </item>
-    <item>
-      <title>[Microsoft Ads] Prisma integration expands to delivery reporting and invoicing for the Microsoft Advertising Platform</title>
-      <link>https://about.ads.microsoft.com/en/blog/post/november-2026/prisma-integration-expanded-for-the-microsoft-advertising-platform</link>
-      <description>MediaOcean’s Prisma integration with Microsoft Advertising Platform now supports delivery reporting, invoicing, and reconciliation.</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">c270298b63d6</guid>
-      <category>Microsoft Advertising Blog</category>
-    </item>
-    <item>
-      <title>[Microsoft Ads] 2026 Microsoft Advertising Partner Awards: Japan winners announced</title>
-      <link>https://about.ads.microsoft.com/en/blog/post/november-2026/2026-microsoft-advertising-partner-awards-japan-winners-announced</link>
-      <description>Congratulations to the winners of the 2026 Microsoft Advertising Partner Awards in Japan.</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">be93b421b750</guid>
-      <category>Microsoft Advertising Blog</category>
-    </item>
-    <item>
-      <title>[Microsoft Ads] What's new in Microsoft Clarity: Agent insights, faster answers, and AI discovery</title>
-      <link>https://about.ads.microsoft.com/en/blog/post/november-2026/whats-new-in-microsoft-clarity-agent-insights-faster-answers-and-ai-discovery</link>
-      <description>Microsoft Clarity now shows how agents use your site and answers questions in plain language. Brand Agents help customers find you in Copilot and Bing.</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">02d3e6950e44</guid>
-      <category>Microsoft Advertising Blog</category>
-    </item>
-    <item>
-      <title>[Google Ads] GA4 Acquisition Reports: User vs Traffic Acquisition Explained</title>
-      <link>https://www.youtube.com/watch?v=JDlBZBIOJnQ</link>
-      <description>Learn how to use Google Analytics 4 (GA4) acquisition reports to see where your website traffic comes from and which marketing channels drive engagement, key events, and revenue. In this step-by-step tutorial, you’ll learn the difference between User acquisition and Traffic acquisition, when to use </description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">1933543f9ac5</guid>
-      <category>Loves Data</category>
-    </item>
-    <item>
-      <title>[General] 広告アカウントはどこから見る？分析から改善提案までの考え方を実例で紹介</title>
-      <link>https://www.kwm.co.jp/blog/ads-account-analysis/</link>
-      <description>運用している広告アカウントの成果が悪く、管理画面を開いて分析をする。営業段階のお客さまの広告アカウントに課題がないかを見るために分析をする。広告アカウントの分析は、代理店、自社運用を問わず、Web 広告に携わる人なら誰で [&amp;#8230;]</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">e927a7fe863c</guid>
-      <category>キーマケのブログ</category>
-    </item>
-    <item>
-      <title>[Meta Ads] 47 Meta Ads Creative Enhancements: What They Do and When to Turn Them Off</title>
-      <link>https://www.jonloomer.com/meta-ads-creative-enhancements/</link>
-      <description>&lt;div&gt;&lt;img width="300" height="157" src="https://www.jonloomer.com/wp-content/uploads/2026/11/Meta-Ads-Creative-Enhancements-Guide-300x157.png" class="attachment-medium size-medium wp-post-image" alt="47 Meta Ads Creative Enhancements: What They Do and When to Turn Them Off" style="margin-bottom: 15p</description>
-      <pubDate>2026-11-10T00:00:00Z</pubDate>
-      <guid isPermaLink="false">7053b81db413</guid>
-      <category>Jon Loomer Digital</category>
-    </item>
-    <item>
-      <title>[Google Ads] Holiday 100: Your guide to this year’s top trending gifts</title>
-      <link>https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog-cover_Holiday100_2026.max-600x600.format-webp.webp"&gt;Google’s Holiday 100 is here. Shop the gifts that are most popular this year and see the Search trends behind them.</description>
-      <pubDate>2026-11-09T00:00:00Z</pubDate>
-      <guid isPermaLink="false">3d4bef019bc4</guid>
-      <category>Google Ads Blog (公式)</category>
     </item>
   </channel>
 </rss>
